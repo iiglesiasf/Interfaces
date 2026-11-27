@@ -1,0 +1,142 @@
+/*Maquetación examen*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: azure;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+h1, h2, h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p, a{
+    font-size: 0.75rem; /*rem para el hijo, em para el padre*/
+}
+
+a{
+    text-decoration: none;
+    color: inherit; /*solo hereda del padre*/
+}
+
+.header{
+    background-color: white;
+    max-width: 1200px;
+    margin: 1rem auto;
+    display: flex;
+    justify-content: space-between; /*no align-items Error 1*/
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: sticky; /*no fixed Error 2*/
+    top: 0; /*faltaba*/
+    z-index: 100;
+    overflow: hidden;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span /*el + sobra Error 3*/{
+    color: orange;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.menu .active{
+    color: orange;
+}
+
+.menu a:not(.active):hover{
+    color: orange;
+}
+
+.menu + .actions{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+}
+
+.actions input {
+    width: 155px;
+    padding: 0.5rem;
+    border: 1px solid #e8e3dc;
+    border-radius: 1rem;
+}
+.cart {
+    background-color: #eee7dc;
+    padding: 0.5rem 0.75rem;
+    border-radius: 1rem;
+}
+
+.hero, .products, .contact-section/*falta secondary-banner Error 4*/{
+    max-width: 1120px;
+    margin: 2rem auto;
+    border-radius: 1rem;
+}
+
+.hero{
+    background:none; /*insertar imagen*/
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center; /* Error 5: no es align-self*/
+    gap: 1.5rem;
+}
+
+.btn-explore{
+    background-color: chocolate;
+    padding: 0.75rem 1.25rem;
+    border-radius: inherit;
+}
+
+.title-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.75rem;
+}
+
+.title-section > a{
+    color: chocolate;
+}
+
+.grid-products{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));/*Error 6, falta template*/
+    grid-template-rows: 1fr; /*Error 7: sobra*/
+    gap: 20px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 1rem;
+    overflow: hidden; /*Error 8: none no existe*/
+    border: 1px solid black;
+}
+
+.price{ /*Error 9: faltaba completar con flex*/
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.btn-product{
+    border-radius: 1rem; /*Error 10: no es initial*/
+}
