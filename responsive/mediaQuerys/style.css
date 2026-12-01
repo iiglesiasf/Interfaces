@@ -1,0 +1,143 @@
+@media screen{
+    body{
+        background-color: aquamarine;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    h2{
+        text-decoration: underline solid black;
+    }
+
+    p{
+        color: red;
+    }
+}   
+
+/*
+@media print{
+    body{
+        background-color: aliceblue;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    p{
+        display: none;
+    }
+}
+*/
+
+/*
+@media screen and (max-width: 600px){ /*0px-600px
+    body{
+        background-color: blue;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    h2{
+        font-style: italic;
+    }
+
+    p{
+        color: green;
+    }
+}  
+
+@media screen and (min-width: 601px){
+    body{
+        background-color: green;
+    }
+
+    h1{
+        text-align: right;
+    }
+
+    h2{
+        font-weight: bold;
+    }
+
+    p{
+        color: pink;
+    }
+}  
+
+*/
+
+/*Vamos de las pantallas más grandes a las pequeñas*/
+
+    body{
+        background-color: yellow;
+    }
+
+    h1{
+        text-align: right;
+    }
+
+    h2{
+        font-weight: 900;
+    }
+
+    p{
+        color: blue;
+    }
+
+
+@media screen and (max-width: 480px) {
+
+    body{
+        background-color: blue;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    h2{
+        font-style: italic;
+    }
+
+    p{
+        color: pink;
+    }
+
+}
+
+@media screen and (min-width: 480px) and (max-width: 768px) { /*Rango más recomendable*/
+
+    body{
+        background-color: green;
+    }
+
+    h2{
+        font-weight: bold;
+    }
+
+    p{
+        color: blue;
+    }
+
+
+}
+
+@media screen and (orientation: portrait){
+    body{
+        background-color: red;
+    }
+
+    h2{
+        font-weight: 200;
+    }
+
+    p{
+        color: orange;
+    }
+}
+

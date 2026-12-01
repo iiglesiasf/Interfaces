@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+        Regla @media
+        Sintaxis:
+
+        (se añade en el css externo)
+        @media not/only mediatype and (mediafeature and/not/or mediafeature){
+            CSS rules
+        }
+
+        @media not screen{
+            reglas
+        }
+
+        only: no se usa
+
+
+
+        mediatype:(tipos de medios donde vemos la página)
+            - screen: tablets, móvil, portátil, escritorio...
+            - print impresora
+            speech
+            all todos los medios
+
+        mediafeature:
+            ancho máximo max width
+            ancho mínimo
+            height máximo
+            height: mínimo
+            orientation: landscape / portrait
+            resolución
+            hover
+
+        EJEMPLOS:
+            En pantallas de hasta 600px ponemos fondo azul, h1 centrado, h2 en cursiva, p verde
+            En pantallas de hasta 601px en adelante ponemos fondo verde, h1 negrita, h2 negrita, p rosa
+
+            En pantallas de hasta 0px-480px ponemos fondo azul, h1 centrado, h2 en cursiva, p verde
+            En pantallas de 481px a 768px  fondo verde, h1 derecha, h2 negrita 900, p pink
+            de 769px en adelante fondo amarillo, h1 derecha, h2 negrita 900, p blue
+    -->
+
+    <h1>Diseño Responsive</h1>
+    <h2>Media queries</h2>
+    <p>No imprimir</p>
+
+</body>
+</html>

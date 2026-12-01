@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabecera responsive</title>
+    <script src="https://kit.fontawesome.com/69898e44be.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <!--<link rel="stylesheet" href="menuResponsiveSmallScreen.css" media="screen and (max-width:768px)">--> <!-- Crea directamente la media query-->
+</head>
+<body>
+    <header class="header"> 
+        <a href="menuResponsive.html" class="logo">LOGO</a>
+        
+        <label for="menu-toggle"> 
+            <i class="fa-solid fa-bars"></i> <!-- Debe estar metido en un button si usamos JavaScript-->
+        </label>
+
+        <input type="checkbox" id="menu-toggle"> <!-- si clicamos en el icono, el checkbox se verá afectado-->
+
+        <nav class="nav">
+            <a href="#" class="active">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Productos</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            
+        </nav>
+    
+    </header>
+</body>
+</html>

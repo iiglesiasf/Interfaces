@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.header{
+    background-color: black;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight:900; /*lo mismo que bold*/
+}
+
+.header i{
+    color: aliceblue;
+    display: none;
+}
+
+input[type="checkbox"]{
+    display: none;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav a{
+    padding: 0.5rem 0.75rem;
+}
+
+.nav .active{
+    color: darkorange;
+}
+
+.nav a:not(.active):hover{
+    color: orange;
+}

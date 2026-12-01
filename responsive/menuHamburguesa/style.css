@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.header{
+    background-color: black;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight:900; /*lo mismo que bold*/
+}
+
+.header i{
+    color: aliceblue;
+    display: none;
+}
+
+input[type="checkbox"]{
+    display: none;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav a{
+    padding: 0.5rem 0.75rem;
+}
+
+.nav .active{
+    color: darkorange;
+}
+
+.nav a:not(.active):hover{
+    color: orange;
+}
+
+/*Punto de ruptura en 768px*/
+@media screen /*tipo de medio*/ and (max-width:768px){
+    
+    .header{
+        flex-wrap: wrap;
+    }
+    
+    .header i{
+        display: block;
+    }
+    
+    .nav{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        align-items: flex-start;
+        margin-top: 1rem;
+    }
+
+    input[type="checkbox"]:checked + .nav{
+        display: flex;
+    }
+}

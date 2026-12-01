@@ -1,0 +1,84 @@
+* { 
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f4ee; color: #292820;
+}
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+p, a{
+    font-size: 0.75rem
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.header {
+    max-width: 1200px;
+    margin: 1rem auto;
+    padding: 1rem 1.5rem;
+    background-color: white;
+    display: flex;
+    justify-content: space-between; /*Error 1 puse align-items: space-between*/
+    /*align-items: center; vale con o sin él son de la misma altura*/
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: sticky; /*Error 2: position:fixed y sin top. Falta position: sticky; top: 0;*/
+    top: 0;
+    z-index: 100;
+    overflow: hidden;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+.logo span { /*Error 3 el selector .logo + span es sin el más*/
+    color: #d47b45;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    color: #666;
+    display: none;
+}
+.menu .active {
+    color: #bd7045;
+}
+.menu a:not(.active):hover{
+    color: #d47b45;
+}
+.menu + .actions { /*esto no es error está ok!!!!*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+}
+.actions input {
+    width: 155px;
+    padding: 0.5rem;
+    border: 1px solid #e8e3dc;
+    border-radius: 1rem;
+}
+.cart {
+    background-color: #eee7dc;
+    padding: 0.5rem 0.75rem;
+    border-radius: 1rem;
+}
+
+/*Ejercicio media querys: debe quedar como en la imagen adjunta*/
+@media screen and (max-width:900px){ /*Punto de ruptura en 900px*/
+    .header{
+        flex-wrap: wrap;
+    }
+    
+    .header i{
+        display: block;
+    }
+}
