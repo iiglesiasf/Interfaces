@@ -1,0 +1,197 @@
+*{ /*Estilos generales para pantallas grandes (de más de 900px)*/
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+} 
+body{
+    background-color:#DBDBDB; 
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+    background-color: black;
+    border-radius: 20px;
+    padding: 15px;
+    overflow: hidden;
+}
+.header{
+    padding: 10px 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /*útil para diseño responsive, no hace falta volver a ponerlo más abajo*/
+}
+.header img:hover{ 
+   filter:contrast(0.3);
+}
+.nav{
+    display:flex;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 1px 1px 6px #84F70B;
+}
+.nav a{
+    text-decoration: none;
+    color:#DBDBDB;
+    padding: 20px;
+}
+.nav a:not(.activo):hover{
+    background-color:#84F70B;
+    color:black;
+}
+.nav a.activo{
+    background-color: #444444;
+    border-top:4px solid #84F70B;
+}
+.gallery{
+    color: #DBDBDB;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /*útil para diseño responsive*/
+    padding: 15px;
+    text-align: justify;
+    margin-top: 40px;
+}
+.target{
+    flex-basis: 32%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.target:hover{
+    border-radius: 5px;
+    box-shadow: 1px 1px 6px gainsboro;
+}
+.footer{
+    margin:20px 0px;
+    display:flex; 
+    flex-direction: column; 
+}
+.footer .imagenesPie{
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;
+    flex-wrap: wrap;
+}
+.footer .imagenesPie img{
+    width: 100px;
+    height: 100px;
+}
+.footer .imagenesPie img:hover{
+    filter:brightness(0.2);
+}
+.footer .enlacesPie{
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px;
+    color:white;
+}
+.footer .enlacesPie span > a{
+    color: #84F70B;
+    text-decoration: none;
+}
+.footer .enlacesPie span > a:hover{
+    text-decoration:underline dashed #84F70B;
+}
+
+/*Puntos de ruptura:
+
+    Escritorio más de 900px 
+        Galería 3 columnas ancho 32%
+
+    Tablet hasta 900px 
+        Container ancho 85%
+        Galería 2 columnas ancho 48%
+        
+    Móvil/Tablet hasta 768px
+        Header en columna centrado
+        Container ancho 90%
+        Galería 2 columnas ancho 48%
+        Imágenes del Pie 80x80
+        Enlaces del pie centrados
+
+    Móvil hasta 600px 
+        Container 95%
+        Menú navegación en columna, centrado ocupando el 100%
+        Galería 1 columna ancho 100%
+        Imágenes del Pie 70x70
+*/
+
+@media screen and (max-width:900px){
+    .container{
+        width: 85%;
+    }
+
+    .gallery{
+        display: grid;
+        grid-template-columns: 48% 48%;
+    }
+
+    /*.target{ Si fuese sin grid
+        width:48%;
+    }*/
+}
+
+
+@media screen and (max-width:768px){
+    .header{
+        align-items: center;
+    }
+
+    .container{
+        width: 90%;
+    }
+
+    .gallery{
+        grid-template-columns: repeat(2, 48%);
+    }
+
+    .footer .imagenesPie img{
+        width: 80px;
+        height: 80px;
+    }
+
+    .footer .enlacesPie{
+        justify-content: center; 
+    }
+}
+
+@media screen and (max-width:600px){
+    .container{
+        width: 95%;
+    }
+
+    .header{
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .nav{
+        width: 100%;
+    }
+
+    .nav a{
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .gallery{
+        grid-template-columns: 100%;
+    }
+
+    .footer .imagenesPie img{
+        width: 70px;
+        height: 70px;
+    }
+}
