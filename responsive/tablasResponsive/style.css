@@ -1,0 +1,46 @@
+*{ /* PRIMERA SOLUCIÓN*/
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.tabla-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 15px;
+}
+
+/*PUNTOS DE RUPTURA: SEGUNDA SOLUCIÓN*/
+
+/*768PX*//*
+@media screen and (max-width: 768px){
+    th, td{
+        padding: 10px;
+    }
+
+}*/
+
+
+/*480px*//*
+@media screen and (max-width: 480px){
+    th, td{
+        padding: 5px;
+    }
+}*/
+
+/*OCULTAR COLUMNAS: TERCERA SOLUCIÓN*/
+
+@media screen and (max-width: 480px){
+    .columna-extra{
+        display: none;
+    }
+}

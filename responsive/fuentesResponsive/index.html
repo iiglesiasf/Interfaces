@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuentes Responsive</title>
+    <style>
+        h1{
+            font-size: 5vw;
+            width: clamp(200px, 50%, 600px);
+        }
+
+        p{
+            font-size:1.5vw;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!--    FUENTES RESPONSIVE:
+
+        1-Usando media queries @media y variando el tamaño de la fuente
+
+        2-Usando medidas relativas rem / em
+
+        3-Usando medidas relativas vw (viewport width) dependen del tamaño de la ventana, Porcentaje del ancho de la ventana
+            1vw equivale al 1% del ancho de la ventana.
+            La fuente cambia automáticamente al modificar el ancho de la ventana, sin necesidad de utilizar media queries.
+            Problema de usar vw: en móviles, la fuente puede hacerse demasiado pequeña y en pantallas grandes puede crecer demasiado.
+
+        4-Función clamp() especialmente interesante para el diseño responsive porque permite establecer un tamaño mínimo, uno preferido y uno máximo.
+            h1 {
+                font-size: clamp(24px, 4vw, 48px);
+            }
+                24px: tamaño mínimo. (nunca será inferior a 24px)
+                4vw: tamaño que intenta utilizar según el ancho de pantalla.
+                48px: tamaño máximo. (nunca será superior a 48px)
+
+        Cosas a considerar:
+            Los títulos deben reducirse en pantallas pequeñas.
+            El texto de los párrafos debe seguir siendo legible. Evitar textos demasiado pequeños (como 10px o 11px).
+            Ajustar la altura de línea (line-height) para facilitar la lectura.
+            Evitar que los títulos ocupen demasiadas líneas en móviles
+            Mantener una jerarquía visual entre títulos, subtítulos y párrafos.
+
+                    Elemento	Móvil	Tablet	Escritorio
+                        h1	    24px	32px	40px
+                        h2	    20px	26px	32px
+                        h3	    18px	22px	26px
+                    Párrafo	    14px	16px	18px
+                Texto pequeño	12px	14px	14px
+                
+    -->
+    <h1>Fuentes Responsive</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dolorum consectetur fuga voluptatem esse facilis, vero debitis natus at. Illo tempore officiis, temporibus autem inventore mollitia eaque quisquam quod labore!</p>
+</body>
+</html>

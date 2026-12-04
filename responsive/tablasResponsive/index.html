@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas Responsive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+        TABLAS RESPONSIVE 
+        El diseño responsive de tablas en CSS es un apartado importante porque las tablas tradicionales suelen
+        tener problemas en pantallas pequeñas: tienen muchas columnas, el contenido se comprime y aparece el 
+        desplazamiento horizontal.
+        
+            Primera solución: desplazamiento horizontal
+                Es la técnica más sencilla y una de las más utilizadas.
+                La idea es mantener la tabla con su estructura original, pero permitir que el usuario se 
+                desplace horizontalmente cuando no quepa.
+
+            Segunda solución: modificar el tamaño de la tabla con media queries
+                Otra posibilidad es adaptar los tamaños para que la tabla ocupe mejor el espacio disponible.
+                Adaptamos tamaños en padding de las celdas, tamaños de letra...
+                Esta solución funciona cuando la tabla tiene pocas columnas. Si tiene demasiadas, puede resultar difícil leerla.
+
+            Tercera solución: ocultar columnas en móviles
+                En ocasiones hay información secundaria que podemos ocultar en pantallas pequeñas.
+                Podemos mostrar el nombre del producto, categoría y el precio, pero ocultar el proveedor y el stock.
+                Las columnas que queramos ocultar las identificamos con una clase dentro de la tabla para en las media queries ocultarlas
+                Ojo: no debemos ocultar información necesaria para comprender los datos.
+
+
+
+            Técnica	                Cuándo utilizarla
+            overflow-x: auto	    Tablas con muchas columnas
+            Reducir tamaños	        Tablas pequeñas o con pocas columnas
+            Ocultar columnas	    Cuando existen datos secundarios
+    -->
+    <div class="tabla-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th class="columna-extra">Stock</th>
+                <th class="columna-extra">Proveedor</th>
+                <th>Descripción</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Teclado</td>
+                <td>Periféricos</td>
+                <td>35 €</td>
+                <td class="columna-extra">20</td>
+                <td class="columna-extra">Logitech</td>
+                <td>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni debitis fuga consectetur alias excepturi voluptates vero porro modi dolor tempora et.</td>
+            </tr>
+            <tr>
+                <td>Monitor</td>
+                <td>Pantallas</td>
+                <td>189 €</td>
+                <td class="columna-extra">8</td>
+                <td class="columna-extra">Samsung</td>
+                <td>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni debitis fuga consectetur alias excepturi voluptates vero porro modi dolor tempora et.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Atque, hic veritatis facere reprehenderit illo similique consequatur id. Laborum, nesciunt architecto, non deserunt maxime, id reprehenderit alias dolorem ratione harum quaerat.
+    Voluptates accusantium a exercitationem, ullam consequuntur dicta omnis dignissimos unde? Illum, perferendis aperiam deleniti totam ad asperiores quasi illo veritatis, iure similique corrupti accusantium adipisci! Quod sit ut laudantium accusantium!
+    Illo, voluptatum alias repellendus temporibus dolores qui? Esse sit, ipsa quaerat delectus corporis reiciendis unde tempora dolore nam repellat impedit doloribus consequuntur, odit dolor expedita omnis et. Dolores, omnis quas!
+    Ab, maxime? Unde vel dolor perspiciatis sunt id vero minima totam? Molestiae repellendus quisquam recusandae eos ullam exercitationem nobis, harum quaerat dolores facilis, ipsam est laborum ea vitae aut incidunt.
+    Ipsa quasi nam voluptatibus cumque nihil accusantium, quibusdam delectus exercitationem, optio corrupti incidunt! Alias fugiat voluptatum doloribus inventore iure saepe pariatur non consequatur. Facilis unde laborum sequi inventore eos dicta.
+    Excepturi alias quisquam magnam itaque amet unde veniam commodi doloribus, quos, dolore blanditiis incidunt at est fuga vel officia quaerat repellat. Quam numquam eos obcaecati dignissimos aliquam quos, quod quas!
+    Labore non dolorum obcaecati est unde repellendus amet molestias quos iste harum nesciunt numquam suscipit exercitationem assumenda veritatis vitae vero libero alias, nostrum blanditiis sequi consequuntur culpa ab? Doloremque, reiciendis?
+    Provident perferendis quo praesentium. Rem quod debitis sed ex quisquam veritatis omnis cumque ipsam non adipisci voluptas natus ipsum possimus eligendi, velit ad eius repudiandae nemo voluptatem accusantium? Maxime, quisquam!
+    Hic iste quo molestias quasi doloremque voluptas, fugiat cupiditate saepe numquam culpa recusandae! Optio harum aliquid, vitae, adipisci doloremque, vero officia eum consequuntur nulla quae quos ea sunt officiis soluta.
+    Quo exercitationem mollitia inventore, est doloribus accusantium neque quaerat cum? Excepturi a quo possimus, mollitia sint voluptate aspernatur pariatur. Similique voluptatem eius dolor dolorum provident soluta blanditiis repellendus placeat rerum.</p>
+</body>
+</html>
