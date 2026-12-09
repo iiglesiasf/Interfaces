@@ -21,13 +21,10 @@ body{
     padding: 25px;
     border-radius: 15px;
     width: 50%;
-    height:80%;
     font-family: Shanti;
     display: flex;
     flex-direction: column;
-    gap: 15px;
-    justify-self: center;
-    
+    gap: 15px;    
 }
 
 #form h2{
