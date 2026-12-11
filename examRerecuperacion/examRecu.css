@@ -1,0 +1,250 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(31, 31, 31);
+    color: white;
+}
+
+.nav{
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid white;
+    padding: 10px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nav a:hover{
+    color: #b3262e;
+}
+
+.nav a:last-child i{
+    display: block;
+    margin-left: 850px;
+}
+
+.nav .active{
+    color: red;
+    border-bottom: 1px solid red;
+}
+
+.nav i{
+    color: white;
+}
+
+
+.header-image img{
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.header-caption{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header-caption h2{
+    color: white;
+    text-transform: uppercase;
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    font-size: 85px;
+    margin-right: 15px;
+}
+
+.header-caption h3{
+    color: red;
+    position: absolute;
+    bottom: 15px;
+    right: 0;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.band{
+    background-color: white;
+    color: black;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.band h2{
+    font-size: 48px;
+    letter-spacing: 5px;
+    border-bottom: 2px solid red;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+}
+
+.band p{
+    text-align: justify;
+}
+
+.band h2 + p{
+    margin-top: 10px;
+}
+
+.band-gallery{
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.member-card{
+    color: white;
+    text-align: center;
+}
+
+.member-card:hover{
+    border: 1px solid #b3262e;
+}
+
+.member-card h3{
+    padding: 15px;
+    background-color: black;
+}
+
+.contact-section{
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section h2{
+    font-size: 48px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contact-content{
+    display: grid;
+    grid-template-areas: "datos form";
+    grid-template-columns: 1fr 4fr;
+    justify-content: center;
+    gap: 45px;
+
+}
+
+.contact-details{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    grid-area: datos;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    grid-area: form;
+    width: 100%;
+    color: white;
+    
+}
+
+.contact-form form input{
+    background-color: black;
+    border: 1.5px solid rgb(80, 80, 80);
+
+}
+
+.contact-form form textarea{
+    background-color: black;
+    border: 2px solid rgb(80, 80, 80);
+    height: 100px;
+}
+
+#name, #email{
+    height: 25px;
+}
+
+.contact-form form .submit-button{
+    background-color: red;
+    color: white;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.contact-form form .submit-button:hover{
+    background-color: #801b21;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+}
+
+.footer .social-icons{
+    display: flex;
+    gap: 15px;
+}
+
+.footer .social-icons:hover{
+    color: #b3262e;
+}
+
+.copyright a{
+    text-decoration: none;
+    color: red;
+
+}
+
+
+@media screen and (max-width: 900px){
+    .band-gallery{
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+    }
+
+    .contact-content{
+        display: grid;
+        grid-template-areas: "datos" "form";
+        grid-template-columns: 1fr;
+        justify-content: center;
+        gap: 45px;
+    }
+
+    .header-caption h2{
+        font-size: 75px;
+    }
+
+    .header-caption h3{
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .band-gallery{
+        display: grid;
+        grid-template-columns: 1fr; 
+    }
+
+    .header-caption h2{
+        font-size: 55px;
+    }
+
+    .header-caption h3{
+        font-size: 15px;
+    }
+}

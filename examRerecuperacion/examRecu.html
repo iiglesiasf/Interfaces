@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Los Ángeles - Band</title>
+    <script src="https://kit.fontawesome.com/69898e44be.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="examRecu.css" />
+</head>
+<body>
+    <!-- MENÚ NAVEGACIÓN -->
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="banda.html" class="active">Band</a>
+        <a href="tour.html">Tour</a>
+        <a href="contacto.html">Contact</a>
+        <a href="noticias.html">News</a>
+        <a href="buscar.html" class="search-link">
+            <i class="fas fa-search">LUPA</i>
+        </a>
+    </nav>
+
+    <!-- IMAGEN CABECERA -->
+    <header class="header-image">
+        <img src="img_la.jpg" alt="Los Ángeles band" />
+        <div class="header-caption">
+            <h2>Los Ángeles</h2>
+            <h3>¡Thank you guys, never forget you!</h3>
+        </div>
+    </header>
+
+    <main>
+        <!-- BANDA -->
+        <section class="band">
+            <h2>The Band</h2>
+            <p>We love music</p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Atque inventore nihil dolores unde neque minus alias, commodi eveniet veniam provident! Animi, commodi culpa sapiente asperiores libero aliquid est voluptatum laborum!
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo ex eos et fugiat, odit dicta aut totam magni nobis ratione suscipit provident, amet rerum eligendi quod. Dolor, eveniet. Laborum, provident.
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit culpa repellat officia, nostrum amet at quis autem, obcaecati animi quibusdam sint error dolor deleniti adipisci. At amet corporis autem accusamus.
+            </p>
+            <div class="band-gallery">
+                <article class="member-card">
+                    <h3 class="member-name">MEMBER 1</h3>
+                    <img src="img_bandmember.jpg" alt="Band member 1" />
+                </article>
+                <article class="member-card">
+                    <h3 class="member-name">MEMBER 2</h3>
+                    <img src="img_bandmember.jpg" alt="Band member 2" />
+                </article>
+                <article class="member-card">
+                    <h3 class="member-name">MEMBER 3</h3>
+                    <img src="img_bandmember.jpg" alt="Band member 3" />
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contact-section">
+            <h2>Contact</h2>
+            <div class="contact-content">
+                <address class="contact-details">
+                    <p><i class="fas fa-map-marker-alt"></i> Coruña, CO</p>
+                    <p><i class="fas fa-phone"></i> Telf: +34 600 600 600</p>
+                    <p><i class="fas fa-envelope"></i> Email: mail@mail.com</p>
+                </address>
+                <div class="contact-form">
+                    <form action="pagina.php" method="get">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required />
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your message" required></textarea>
+
+                        <input class="submit-button" type="submit" value="SEND" />
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAPA GOOGLE -->
+        <div class="map-section">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.877823110653!2d-8.413912624809061!3d43.35866617111757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2e7c8e43aec34f%3A0x51d67a4981c97ea5!2sC.%20Ribadavia%2C%204%2C%2015007%20A%20Coru%C3%B1a%2C%20La%20Coru%C3%B1a!5e0!3m2!1ses!2ses!4v1706036919094!5m2!1ses!2ses"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de Coruña, España"
+            ></iframe>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer" >
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i>I</a>
+            <a href="#"><i class="fab fa-facebook"></i>I</a>
+            <a href="#"><i class="fab fa-facebook-messenger">I</i></a>
+            <a href="#"><i class="fab fa-pinterest"></i>I</a>
+        </div>
+        <div class="copyright">
+            <p>Powered by <a href="#">@DiseñoInterfaces</a></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -8,12 +8,74 @@
 
 body{
     background-color: #0B0D09;
+    color: white;
 }
+
+.portadaImagen{
+    width: 100%;
+    position: relative;
+    opacity: 0.5;
+    object-position: cover;
+}
+
+.portadaElementos{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    bottom: 0;
+    margin-left: 75px;
+}
+
+.portadaElementos h1{
+    font-family: Amaranth-Bold;
+    font-size: 64px;
+}
+
+.portadaElementos p:first-child{
+    background-color: #CAFF7F;
+    color: black;
+    border-radius: 15px;
+    font-family: Shanti;
+    font-size: 12px;
+    padding: 3px;
+    width: 14%;
+    text-align: center;
+}
+
+.portadaElementos p:nth-child(3){
+    width: 75%;
+    font-family: Shanti;
+}
+
+.portadaElementos a{
+    text-decoration: none;
+    color: white;
+    text-align:center;
+}
+
+.boton_play{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: #B27547;
+    border-radius: 10px;
+    width: 14%;
+    padding: 12px;
+    font-family: Shanti;
+    font-size: 14px;
+}
+
+.portadaElementos img{
+    width: 15px;
+    height: 15px;
+}
+
 
 /*Galeria entera*/
 .galeria{
     padding: 75px;
-
 }
 
 
@@ -95,7 +157,6 @@ body{
 }
 
 a p{
-    
     color: white;
     font-family: Shanti;
 }
