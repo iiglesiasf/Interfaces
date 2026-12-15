@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+
+    .tarjeta{
+        width: 300px;
+        height: 150px;
+        position: relative;
+    }
+
+    .etiqueta{
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+
+    .caja-relativa{
+        position: relative;
+        top: 20px;
+        right: 30px;
+    }
+
+    .caja-fija{
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .cabecera{
+        position: sticky;
+        top: 0;
+    }
+
+    .etiqueta{
+
+        z-index: 99;
+    }
+
+
+
+</style>
+<body>
+
+    <header class="cabecera">
+        <h1>Mi página web</h1>
+    </header>
+
+    <main>
+        <section class="tarjeta">
+            <h2>Producto destacado</h2>
+            <p>Descubre nuestro nuevo producto.</p>
+
+            <span class="etiqueta">OFERTA</span>
+        </section>
+
+        <div class="caja-relativa">
+            Caja relativa
+        </div>
+
+        <div class="caja-fija">
+            Ayuda
+        </div>
+
+        <div class="contenido">
+            <p>Contenido de la página</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+            <p>Más contenido para poder desplazarnos.</p>
+        </div>
+    </main>
+
+</body>
+</html>

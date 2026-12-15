@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correo Coruña</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="barra">
+            <h1>Correo Coruña</h1>
+            <input class="buscar" type="text" placeholder="Buscar mensajes">
+        </header>
+
+        <nav class="carpetas">
+            <ul>
+                <li class="activa">Recibidos</li>
+                <li>Enviados</li>
+                <li>Borradores</li>
+                <li>Papelera</li>
+            </ul>
+        </nav>
+
+        <main class="mensajes">
+            <article class="mensaje" data-leido="no">
+                <span class="remitente">Ana Prado</span>
+                <span class="asunto">Reunión del jueves a las 10:00</span>
+                <span class="hora">10:32</span>
+            </article>
+            <article class="mensaje" data-leido="no">
+                <span class="remitente">Banco Atlántico</span>
+                <span class="asunto">Resumen de movimientos de octubre</span>
+                <span class="hora">09:15</span>
+            </article>
+            <article class="mensaje" data-leido="no">
+                <span class="remitente">Lucía Varela</span>
+                <span class="asunto">Fotos del fin de semana</span>
+                <span class="hora">08:40</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Pablo Rey</span>
+                <span class="asunto">Re: presupuesto del proyecto</span>
+                <span class="hora">Ayer</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Correos</span>
+                <span class="asunto">Tu paquete llegará mañana</span>
+                <span class="hora">Ayer</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Marta Gil</span>
+                <span class="asunto">Entradas para el concierto</span>
+                <span class="hora">Ayer</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Soporte</span>
+                <span class="asunto">Ticket #4521 resuelto</span>
+                <span class="hora">Lun</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Iván Costa</span>
+                <span class="asunto">Cambio de turno el viernes</span>
+                <span class="hora">Lun</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Biblioteca</span>
+                <span class="asunto">Devolución de libros pendiente</span>
+                <span class="hora">Dom</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Clara Mella</span>
+                <span class="asunto">Cumpleaños de Sara</span>
+                <span class="hora">Dom</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Gimnasio</span>
+                <span class="asunto">Tu cuota de octubre</span>
+                <span class="hora">Sáb</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Diego Lago</span>
+                <span class="asunto">Re: viaje a Santiago</span>
+                <span class="hora">Sáb</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Newsletter</span>
+                <span class="asunto">Las noticias de la semana</span>
+                <span class="hora">Vie</span>
+            </article>
+            <article class="mensaje" data-leido="si">
+                <span class="remitente">Alba Rois</span>
+                <span class="asunto">Apuntes de la clase de CSS</span>
+                <span class="hora">Vie</span>
+            </article>
+        </main>
+
+        <aside class="detalle">
+            <h2>Reunión del jueves a las 10:00</h2>
+            <p>Hola, te recuerdo que el jueves tenemos la reunión de seguimiento en la sala 2. Lleva los informes del mes y el calendario actualizado.</p>
+            <p>Un saludo, Ana.</p>
+        </aside>
+    </div>
+</body>
+</html>

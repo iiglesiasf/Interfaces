@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f3ee;
+    color: #222;
+}
+
+.barra {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: #1b4332;
+}
+
+.barra ul {
+    list-style-type: none;
+}
+
+.barra li {
+    float: left;
+}
+
+.barra li:last-child {
+    float: right;
+}
+
+.barra a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.limpiar {
+    clear: both;
+}
+
+.hero {
+    position: relative;
+    padding: 60px 20px;
+    background-color: #52796f;
+    color: white;
+    text-align: center;
+}
+
+.sello {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 80px;
+    height: 80px;
+    padding-top: 22px;
+    border: 3px solid white;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.articulo {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.articulo h2 {
+    margin-bottom: 14px;
+}
+
+.etiqueta {
+    position: relative;
+    top: -8px;
+    padding: 2px 8px;
+    background-color: #e63946;
+    color: white;
+}
+
+.foto {
+    float: left;
+    width: 240px;
+    margin: 0 20px 10px 0;
+    border-radius: 6px;
+}
+
+.cita {
+    float: right;
+    width: 30%;
+    margin: 0 0 10px 20px;
+    padding: 12px;
+    background-color: #fff3d6;
+    border-left: 4px solid #e0a100;
+}
+
+.articulo p {
+    margin-bottom: 12px;
+}
+
+.destacado {
+    position: relative;
+    clear: both;
+    margin: 20px 0;
+    padding: 16px;
+    border: 1px dashed #b38b00;
+}
+
+.mancha {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffd54f;
+    z-index: 1;
+}
+
+.texto-nota {
+    position: relative;
+    z-index: 2;
+}
+
+.articulo h3 {
+    margin: 18px 0 10px;
+}
+
+.cajaScroll {
+    height: 140px;
+    padding: 10px;
+    overflow: auto;
+    background-color: white;
+    border: 1px solid #bbb;
+}
+
+.padre {
+    position: relative;
+    height: 180px;
+    background-color: #dfe9e3;
+}
+
+.hijo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50%;
+    height: 50%;
+    background-color: #2d6a4f;
+    color: white;
+    text-align: center;
+}
+
+.detalle {
+    display: none;
+    padding-left: 24px;
+}
+
+.plegable:hover + .detalle {
+    display: block;
+}
+
+.pie {
+    padding: 20px;
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+}
+
+.aviso {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    padding: 10px 16px;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+}

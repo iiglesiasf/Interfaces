@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef4f7;
+    color: #12303d;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-around;/**/
+    align-items: center;
+    padding: 16px 30px;
+    background-color: #0f4c64;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+}
+
+.cabecera a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    order: /*first*/ 1;
+}
+
+main {
+    padding: 20px 30px;
+}
+
+.bloque {
+    margin-bottom: 30px;
+}
+
+.bloque h2 {
+    margin-bottom: 14px;
+}
+
+/*.destacada {
+    flex-grow: 2;
+    background-color: #ffe9b8;
+} MAS ABAJO
+*/
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta {
+    flex-basis: 300px;
+    flex-grow: 1;
+    padding: 16px;
+    background-color: white;
+    border: 1px solid #c4d8e0;
+    border-radius: 8px;
+}
+
+.destacada {
+    flex-grow: 2;
+    background-color: #ffe9b8;
+}
+
+.franja {
+    display: flex;
+    align-items: center;
+    height: 200px;
+    gap: 15px;
+    padding: 15px;
+    background-color: #d6e8ef;
+}
+
+.caja {
+    width: 170px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #9cc0cf;
+
+}
+
+.arriba {
+    align-self: flex-start;
+}
+
+.abajo {
+    align-self: flex-end;
+}
+
+.ultima {
+    justify-self: flex-end;
+}
+
+.reparto {
+    display: flex;
+    gap: 10px;
+}
+
+.parte {
+    flex-basis: 100px;
+    flex-grow: 1;
+    padding: 14px;
+    background-color: #bcdbe6;
+    text-align: center;
+}
+
+.doble {
+    /*flex-shrink: 2;*/ flex-grow: 2;
+}
+
+.avisos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.aviso {
+    padding: 10px 16px;
+    background-color: #0f4c64;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.pie {
+    display: flex;
+    flex-direction: wrap row;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 24px 30px;
+    background-color: #12303d;
+    color: white;
+}
+
+.col {
+    flex-basis: 40%;
+}
+
+.redes {
+    display: flex;
+    flex-wrap: wrap;/**/
+    gap: 8px;
+    width: 220px;
+}
+
+.redes span {
+    width: 90px;
+    padding: 4px 0;
+    background-color: #0f4c64;
+    text-align: center;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas · Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="panel">
+        <aside class="lateral">
+            <div class="marca">Atlas</div>
+            <ul class="enlaces">
+                <li class="activo">Resumen</li>
+                <li>Pedidos</li>
+                <li>Clientes</li>
+                <li>Informes</li>
+                <li>Ajustes</li>
+            </ul>
+        </aside>
+
+        <div class="principal">
+            <header class="cabecera">
+                <h1>Resumen</h1>
+                <div class="acciones">
+                    <button>Exportar</button>
+                    <button>Filtrar</button>
+                </div>
+            </header>
+
+            <section class="kpis">
+            <div class="kpi">
+                <h3>Ventas</h3>
+                <p class="valor">12.480 €</p>
+            </div>
+            <div class="kpi">
+                <h3>Pedidos</h3>
+                <p class="valor">318</p>
+                <span class="nota">vs. mes anterior: +4,2 % y objetivo cumplido</span>
+            </div>
+            <div class="kpi">
+                <h3>Clientes</h3>
+                <p class="valor">1.204</p>
+            </div>
+            <div class="kpi">
+                <h3>Devoluciones</h3>
+                <p class="valor">2,1 %</p>
+            </div>
+            </section>
+
+            <section class="graficos">
+                <div class="grafico grande">
+                    <h3>Ventas por semana</h3>
+                    <div class="barras">
+                        <div class="barra b1"></div>
+                        <div class="barra b2"></div>
+                        <div class="barra b3"></div>
+                        <div class="barra b4"></div>
+                        <div class="barra b5"></div>
+                    </div>
+                </div>
+                <div class="grafico g2">
+                    <h3>Canales</h3>
+                    <p>Web 62 % · Tienda 28 % · Otros 10 %</p>
+                </div>
+                <div class="grafico g3">
+                    <h3>Objetivo</h3>
+                    <p>82 % del objetivo mensual.</p>
+                </div>
+            </section>
+
+            <table class="tabla">
+                <thead>
+                    <tr><th>Pedido</th><th>Cliente</th><th class="num">Importe</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>#4521</td><td>Marta Gil</td><td class="num">89,00 €</td></tr>
+                    <tr><td>#4522</td><td>Iván Costa</td><td class="num">45,50 €</td></tr>
+                    <tr><td>#4523</td><td>Lucía Prado</td><td class="num">120,00 €</td></tr>
+                    <tr><td>#4524</td><td>Pablo Rey</td><td class="num">33,90 €</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

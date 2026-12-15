@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        list-style-type: none;
+    }
+
+    ul li:nth-child(even){
+        background-color: grey;
+    }
+
+    ul li:first-child{
+        color: green;
+    }
+
+    ul li:hover{
+        background-color: yellow;
+    }
+
+    h2 + p{
+        color: blue;
+    }
+    
+    .contenedor ~ p{
+        color: red;
+    }
+
+    .contenedor > p{
+        background-color: rgb(195, 195, 195);
+    }
+
+
+</style>
+<body>
+
+    <h1>Lista de tareas</h1>
+
+    <ul class="tareas">
+        <li>Estudiar CSS</li>
+        <li>Practicar HTML</li>
+        <li>Aprender JavaScript</li>
+        <li>Repasar Flexbox</li>
+        <li>Crear una página web</li>
+    </ul>
+
+    <h2>Información adicional</h2>
+
+    <p>Primer párrafo</p>
+    <p>Segundo párrafo</p>
+    <p>Tercer párrafo</p>
+
+    <div class="contenedor">
+        <p>Mensaje principal</p>
+        <div>
+            <p>Mensaje secundario</p>
+        </div>
+    </div>
+
+</body>
+</html>

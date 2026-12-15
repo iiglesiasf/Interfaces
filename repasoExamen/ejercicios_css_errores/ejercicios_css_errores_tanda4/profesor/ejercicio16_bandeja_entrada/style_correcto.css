@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #1d3557;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 200px 1fr 300px;
+    grid-template-rows: 60px 1fr;
+    height: 100vh;
+}
+
+.barra {
+    grid-column: 1 / 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #1d3557;
+    color: white;
+}
+
+.buscar {
+    width: 260px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 16px;
+}
+
+.carpetas {
+    padding: 14px 0;
+    background-color: #e9eef6;
+}
+
+.carpetas ul {
+    list-style-type: none;
+}
+
+.carpetas li {
+    padding: 10px 20px;
+}
+
+.carpetas li.activa,
+.carpetas li:hover {
+    background-color: #cfdcf0;
+}
+
+.mensajes {
+    overflow-y: auto;
+    background-color: white;
+}
+
+.mensaje {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e1e6ef;
+}
+
+.mensaje:hover {
+    background-color: #eef3fb;
+}
+
+.mensaje[data-leido="no"] {
+    background-color: #f4f8ff;
+    border-left: 4px solid #457b9d;
+}
+
+.mensaje[data-leido="no"]::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #457b9d;
+}
+
+.remitente {
+    width: 120px;
+}
+
+.asunto {
+    flex: 1;
+}
+
+.hora {
+    color: #6b7a90;
+}
+
+.detalle {
+    grid-row: 2;
+    grid-column: 3;
+    padding: 20px;
+    overflow: auto;
+    background-color: #f7f9fc;
+}
+
+.detalle h2 {
+    margin-bottom: 10px;
+}
+
+.detalle p {
+    margin-bottom: 10px;
+}

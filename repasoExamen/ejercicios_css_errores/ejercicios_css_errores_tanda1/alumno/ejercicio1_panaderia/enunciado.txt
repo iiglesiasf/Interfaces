@@ -1,0 +1,9 @@
+EJERCICIO REPASO 1: style.css    ENCUENTRA 12 ERRORES
+
+Tema: Flexbox, posicionamiento, especificidad y media queries
+
+El archivo index.html está bien. Abre index.html en el navegador y compáralo con la imagen
+resultado_final.png. Localiza los 12 errores de style.css y corrígelos hasta que la página
+se vea igual que en la imagen. Anota en cada caso la línea, el error y la corrección.
+Algunos errores solo se aprecian al pasar el ratón, hacer scroll, hacer clic en un campo
+o cambiar el tamaño de la ventana.

@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f5fa;
+    color: #14263f;
+}
+
+.cabecera {
+    padding: 10px 30px;
+    background-color: #12355b;
+    color: white;
+}
+
+/*.cabecera::afther 1{*/ .cabecera::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.logo {
+    float: left;
+    width: 60px;
+    border-radius: 50%;
+}
+
+.menu {
+    /*float: rigth; 2*/ float: right;
+    list-style-type: none;
+}
+
+.menu li {
+    display: inline-block;
+}
+
+.menu a {
+    /*display: inline-block;9*/
+    padding: 20px 14px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    position: relative;
+    height: 240px;
+}
+
+.hero img {
+    width: 100%;
+}
+
+.pie-foto {
+    /*position: abosolute;3*/ position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 16px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+}
+
+.contenido {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.principal {
+    float: left;
+    width: 65%;
+}
+
+.principal h2 {
+    margin-bottom: 14px;
+}
+
+.habitacion {
+    /*float: left; 4*/ position: relative;
+    width: 31%;
+    margin: 0 3.5% 20px 0;
+    background-color: white;
+    border: 1px solid #d3dcea;
+    border-radius: 8px;
+}
+
+.habitacion:nth-child(3) {
+    margin-right: 0;
+}
+
+.habitacion img {
+    display: block;
+    width: 100%;
+    /*overflow: hidden 5*/
+}
+
+.habitacion h3,
+.habitacion p {
+    padding: 6px 12px;
+}
+
+.habitaciones::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.lateral {
+    /*float: left; 6*/ float: right; 
+    width: 30%;
+}
+
+.reserva {
+    position: relative;
+    bottom: -40px;
+    margin-bottom: -10px;
+    padding: 16px;
+    background-color: #f2a33a;
+    border-radius: 8px;
+}
+
+.lateral h3 {
+    margin: 10px 0;
+}
+
+.servicio {
+    position: relative;
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    padding: 6px 12px;
+    background-color: #dbe5f3;
+}
+
+.tooltip {
+    display: none;
+    position: absolute;
+    bottom: 110%;
+    left: 0;
+    z-index: 3;
+    width: 150px;
+    padding: 6px;
+    background-color: #222;
+    color: white;
+}
+
+.servicio:hover + .tooltip {
+    display: block;
+}
+
+.resenas {
+    height: 120px;
+    padding: 8px;
+    /*overflow: scroll-y; 7 */ overflow-y: scroll;
+    background-color: white;
+    border: 1px solid #d3dcea;
+}
+
+.resenas p /*> p 8*/ {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #aab7cc;
+}
+
+.pie {
+    padding: 20px;
+    background-color: #12355b;
+    color: white;
+    text-align: center;
+}

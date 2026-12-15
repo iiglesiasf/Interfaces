@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef1fb;
+    color: #1c2147;
+}
+
+.panel {
+    display: flex;
+    min-height: 100vh;
+}
+
+.lateral {
+    width: 200px;
+    padding: 24px 0;
+    background-color: #1c2147;
+    color: #cdd5ff;
+}
+
+.marca {
+    padding: 0 24px 20px;
+}
+
+.enlaces {
+    list-style: none;
+}
+
+.enlaces li {
+    padding: 10px 24px;
+}
+
+.enlaces li.activo {
+    background-color: #3a4390;
+    color: white;
+}
+
+.principal {
+    flex: 1;
+    padding: 24px;
+}
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.acciones {
+    margin-left: auto;
+}
+
+.acciones button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3a4390;
+    color: white;
+}
+
+.kpis {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.kpi {
+    flex: 1;
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.valor {
+    margin: 4px 0;
+}
+
+.graficos {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.grafico {
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.grande {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.g2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.g3 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.barras {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 160px;
+    margin-top: 12px;
+}
+
+.barra {
+    flex: 1;
+    background-color: #7b8cde;
+}
+
+.b1 {
+    height: 40%;
+}
+
+.b2 {
+    height: 75%;
+}
+
+.b3 {
+    height: 55%;
+}
+
+.b4 {
+    height: 90%;
+}
+
+.b5 {
+    height: 30%;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabla th,
+.tabla td {
+    padding: 8px 12px;
+    border: 1px solid #d6daf0;
+    text-align: left;
+}
+
+.tabla tbody tr:nth-child(even) {
+    background-color: #f4f6ff;
+}
+
+.tabla .num {
+    text-align: right;
+}

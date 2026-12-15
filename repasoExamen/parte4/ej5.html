@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+
+    .cabecera{
+        position: sticky;
+        background-color: black;
+        top: 0;
+
+    }
+
+    .cabecera h1{
+        color: white;
+    }
+
+    .articulo{
+        width: 600px;
+        min-height: 200px;
+    }
+
+    .articulo img{
+        width: 150px;
+        float: left;
+        margin-right: 15px;
+    }
+
+    .etiqueta{
+        position: absolute;
+        top: 0;
+        left: 100%;
+        z-index: 99;
+        padding: 10px;
+    }
+
+    .descripcion{
+        width: 300px;
+        height: 100px;
+        border: 1px solid black;
+        overflow: auto;
+    }
+
+    .ayuda{
+        position: fixed;
+        bottom: 0;
+        left: 100%;
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+
+
+</style>
+<body>
+
+    <header class="cabecera">
+        <h1>Mi blog tecnológico</h1>
+    </header>
+
+    <main class="contenido">
+
+        <article class="articulo">
+            <span class="etiqueta">NUEVO</span>
+
+            <img src="ordenador.jpg" alt="Ordenador">
+
+            <h2>El mundo de la programación</h2>
+
+            <p>
+                La programación es una habilidad cada vez más
+                importante. Aprender HTML y CSS permite crear
+                páginas web y desarrollar interfaces visuales.
+                Practicar diariamente ayuda a mejorar nuestras
+                habilidades y comprender mejor el funcionamiento
+                de las tecnologías web.
+            </p>
+        </article>
+
+        <section class="descripcion">
+            <h2>Información adicional</h2>
+            <p>
+                Este texto es demasiado largo para el espacio
+                disponible. Queremos controlar cómo se muestra
+                cuando supera las dimensiones de su contenedor.
+                CSS ofrece distintas propiedades para gestionar
+                el contenido sobrante.
+            </p>
+        </section>
+
+    </main>
+
+    <button class="ayuda">Ayuda</button>
+
+</body>
+</html>

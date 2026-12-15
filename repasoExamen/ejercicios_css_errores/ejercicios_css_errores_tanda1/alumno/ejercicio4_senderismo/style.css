@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f6f8f5;
+    color: #1f2d24;
+}
+
+.portada {
+    height: 50vh;
+    display: /*inline-*/flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    background-color: #2d6a4f;
+    color: white;
+    text-align: center;
+}
+
+.contenido {
+    width: calc(100% - 40px);
+    margin: 20px auto;
+}
+
+.ruta h2 {
+    margin-bottom: 12px;
+}
+
+.ruta p {
+    margin-bottom: 12px;
+}
+
+.mapa {
+    /*text-align:*/float: right;
+    width: 360px;
+    margin: 0 0 12px 20px;
+    border-radius: 8px;
+}
+
+/*[class^="nivel-"] {*/ span[class="nivel-"]{
+    display: inline-block;
+    margin-right: 6px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    color: white;
+}
+
+.nivel-media {
+    background-color: #e09f3e;
+}
+
+.nivel-larga {
+    background-color: #bc4749;
+}
+
+.datos {
+    clear: /*left*/ both;
+    /*min*/max-height: 160px;
+    margin: 20px 0;
+    padding: 12px;
+    overflow-y: auto;
+    background-color: white;
+    border: 1px solid #b7c4bb;
+}
+
+.etapas {
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.etapas li {
+    padding: 8px 0;
+    overflow/*-x*/: hidden;
+    text-overflow: ellipsis;
+}
+
+.etapas li:not(:last-child) {
+    border-bottom: 1px dashed #9aa89f;
+}
+
+.aviso {
+    /*visibility: hidden;*/ display: none;
+    margin-top: 16px;
+    padding: 14px;
+    background-color: #fdecea;
+    border-left: 5px solid #bc4749;
+}
+
+.aviso:target {
+    display: block;
+}
+
+.pie {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #1f2d24;
+    color: white;
+    text-align: center;
+}
+
+.subir {
+    position: fixed;
+    /*buttom: 20px;*/ bottom: 20px;
+    right: 20px;
+    padding: 10px 14px;
+    background-color: #2d6a4f;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+@media (min-width: 600px) {
+    .portada {
+        height: 40vh;
+    }
+    .mapa {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 12px 0;
+    }
+}

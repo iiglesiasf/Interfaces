@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Coruña</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecera">
+        <h1>Agenda Coruña</h1>
+        <p>Todo lo que pasa en la ciudad</p>
+    </header>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="#">Hoy</a></li>
+            <li><a href="#">Esta semana</a></li>
+            <li><a href="#">Conciertos</a></li>
+            <li><a href="#">Teatro</a></li>
+            <li><a href="#">Niños</a></li>
+        </ul>
+    </nav>
+
+    <div class="pagina">
+        <main class="eventos">
+            <h2>Próximos eventos</h2>
+            <article class="evento">
+                <img class="foto" src="img/cartel1.png" alt="Cartel de Concierto en los Jardines">
+                <div class="info">
+                    <h3>Concierto en los Jardines</h3>
+                    <p class="fecha">Sábado 12 · 21:00</p>
+                    <p>Música en directo con cuatro bandas locales.</p>
+                    <a href="#" class="mas">Más información</a>
+                </div>
+                <div class="limpiar"></div>
+            </article>
+            <article class="evento">
+                <img class="foto" src="img/cartel2.png" alt="Cartel de Teatro en la Rúa Real">
+                <div class="info">
+                    <h3>Teatro en la Rúa Real</h3>
+                    <p class="fecha">Domingo 13 · 19:30</p>
+                    <p>Una comedia familiar para todas las edades.</p>
+                    <a href="#" class="mas" title="Gratis">Más información</a>
+                </div>
+                <div class="limpiar"></div>
+            </article>
+            <article class="evento">
+                <img class="foto" src="img/cartel3.png" alt="Cartel de Mercado de artesanía">
+                <div class="info">
+                    <h3>Mercado de artesanía</h3>
+                    <p class="fecha">Sábado 19 · 11:00</p>
+                    <p>Más de treinta puestos junto al puerto.</p>
+                    <a href="#" class="mas">Más información</a>
+                </div>
+                <div class="limpiar"></div>
+            </article>
+        </main>
+
+        <aside class="lateral">
+            <div class="bloque buscador">
+                <h3>Buscar</h3>
+                <input type="text" placeholder="Evento o lugar">
+                <input type="submit" value="Ir">
+            </div>
+            <div class="bloque">
+                <h3>Este fin de semana</h3>
+                <ul class="lista">
+                    <li>Feria del libro</li>
+                    <li>Regata en la ría</li>
+                    <li>Cine al aire libre</li>
+                </ul>
+            </div>
+            <div class="bloque">
+                <h3>Categorías</h3>
+                <div class="filtros">
+                    <span>Música</span>
+                    <span>Teatro</span>
+                    <span>Arte</span>
+                    <span>Niños</span>
+                    <span>Deporte</span>
+                    <span>Cine</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="pie">
+        <p>Agenda Coruña · Programación cultural de la ciudad</p>
+    </footer>
+</body>
+</html>

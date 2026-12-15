@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #1c2540;
+}
+
+.cabecera {
+    padding: 2rem 1rem;
+    background-color: #243b6b;
+    color: white;
+    text-align: center;
+}
+
+.menu {
+    background-color: #1a2c52;
+    color: white;
+    text-align: center;
+    display: inline-block; /*9*/
+}
+
+.menu a {
+    /*display: inline-block;*/
+    padding: 12px 24px;
+    /*color: inheret; 1*/ color: inherit;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu .activo {/*2*/
+    background-color: #3b5aa6;
+}
+
+.contenedor {
+    max-width: 960px;
+    /*margin: 0 atuo;*/ margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+.portada img {
+    width: 60%;
+    margin: 0 auto 1.5rem;
+    /*border-radius: 5opx; 3*/border-radius: 5px;
+}
+
+.cursos h2 {
+    margin-bottom: 1rem;
+}
+
+.col {
+    /*float: left; 4*/ display: flex;
+    width: 33%;
+    margin: 0 0.5%;
+    /*padding: 1,5rem; 5*/padding: 1.5rem;
+    background-color: white;
+    border: 1px solid #d6dcec;
+    border-radius: 10px;
+}
+
+.col, h3 {
+    margin-bottom: 0.5rem;
+}
+
+.boton:link {
+    display: block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    background-color: #3b5aa6;
+    color: white;
+    text-decoration: none;
+}
+
+/*.boton:activo 6{*/ .boton:active {
+    background-color: #14224a;
+}
+
+/*#limpiar {7*/ .limpiar{
+    clear: both;
+}
+
+.boton:hover {
+    background-color: #4f74d0;
+}
+
+.temas {
+    margin: 1.5rem 0;
+}
+
+.lista {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+}
+
+/*.lista li:only-of-child 8{*/.lista li:only-child{
+    list-style-type: square;
+    background-color: #fff3d6;
+}
+
+.aviso {
+    padding: 1rem;
+    background-color: white;
+    border: 2px dotted #3b5aa6;
+}
+
+.pie {
+    margin-top: 1.5rem;
+    padding: 1.2rem;
+    background-color: #243b6b;
+    color: white;
+    text-align: center;
+}

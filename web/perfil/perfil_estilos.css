@@ -1,0 +1,265 @@
+*{ /*Reset basico*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    padding: 64px;
+}
+
+/*Titulo de seccion*/
+h1{
+    font-family: Amaranth-Bold;
+    font-size: 64px;
+    margin-bottom: 5px;
+}
+
+p{
+    font-family: Shanti;
+    font-size: 24px;
+    color: #A39EAB;
+}
+
+/*Perfil*/
+
+.tarjeta{
+    background-color: #171916;
+    border-radius: 16px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+    padding: 24px;
+    align-items: center;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.tarjeta img{
+    border-radius: 40px;
+    width: 252px;
+    height: 314px;
+}
+
+/*Contenido de la tarjeta*/
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-right: 5%;
+}
+
+/*Fila del nombre de usuario*/
+.info_nombre{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info_nombre h2{
+    font-family: Amaranth-Bold;
+    font-size: 38px;
+}
+
+.info_nombre p{
+    color: #D59667;
+    font-family: Shanti;
+    font-size: 16px;
+}
+
+/*Estadisticas tarjeta*/
+.info_nums{
+    display: flex;
+    justify-content: space-between;
+}
+
+/*GALERIA DE CONTENIDOS*/
+
+/*Titulos de seccion*/
+.titulo{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center;
+    margin-bottom: 20px;
+}
+
+
+.titulo h2, h2{
+    color: white;
+    font-size: 36px;
+    font-family: Amaranth-Bold;
+    
+}
+
+.verMas{
+    color: #D59667;
+    font-family: Shanti;
+    text-decoration: none;
+    display: flex;
+    gap:5px;
+    
+}
+
+/*Distribucion de los contenidos*/
+.contenidoFavorito, .contenidoPendiente{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 195px);
+    gap: 95px;
+    margin-bottom: 45px;
+
+}
+
+.portadaImagen{
+    width: 100%;
+    position: relative;
+    opacity: 0.5;
+    object-position: cover;
+}
+
+.portadaElementos{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    bottom: 0;
+    margin-left: 75px;
+}
+
+.peliculas{
+    height: 300px;
+    border-radius: 12px;
+}
+
+/*Textos de los enlaces*/
+
+.contenido a{
+    width:198px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-decoration: none;
+    position: relative;
+}
+
+a p{
+    color: white;
+    font-family: Shanti;
+    font-size: 16px;
+}
+
+a p:nth-child(4){
+    opacity: 0.5;
+}
+
+/*Etiqueta de puntuacion*/
+.puntuacion{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;    
+
+    background-color:rgba(0, 0, 0, 0.737);
+    border-radius: 6px;
+
+    padding: 2px 8px;
+    top: 10px;
+    left: 10px;
+
+}
+
+.puntuacion p{
+    color: white;
+}
+
+
+/*RESEÑAS*/
+
+.resena{
+    background-color: #171916;
+    border-radius: 16px;
+    padding: 24px;
+    font-family: Shanti;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: justify;
+}
+
+h3{
+    font-family: Amaranth-Bold;
+}
+
+.resena_nombre{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+}
+
+.resena_nombre > img{
+    height: 32px;
+    width: 32px;
+    border-radius: 25px;
+}
+
+.resena_nombre .estrellas img{
+    width: 20px;
+    height: 20px;
+}
+
+.resena_nombreContenido{
+    color: #D59667;
+    background-color: #0B0D09;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    width: fit-content;
+}
+
+.resena_pie{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.resena_pie .likes{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.resena_pie img{
+    width: 15px;
+    height: 15px;
+}
+
+
+/* Fonts */
+
+@font-face{
+    font-family: 'Amaranth';
+    src: url(../fonts/Amaranth-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Amaranth-Bold';
+    src: url(../fonts/Amaranth-Bold.ttf);
+}
+
+@font-face{
+    font-family: 'Shanti';
+    src: url(../fonts/Shanti-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Franklin';
+    src: url(../fonts/LibreFranklin-Black.ttf)
+}

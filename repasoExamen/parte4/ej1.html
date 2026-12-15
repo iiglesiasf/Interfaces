@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio CSS 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    h1{
+        color: blue;
+    }
+
+    .productos{
+        display: flex;
+        gap: 10px;
+    }
+
+    .producto{
+        width: 150px;
+        height: 100px;
+        background-color: grey;
+        display: inline-block;
+    }
+
+    nav a{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .destacado{
+        display: block;
+    }
+
+
+    h1:hover{
+        color: red;
+    }
+
+    .producto:hover{
+        background-color: green;
+    }
+
+
+</style>
+<body>
+
+    <h1>Nuestros productos</h1>
+
+    <section class="productos">
+        <div class="producto">Producto 1</div>
+        <div class="producto">Producto 2</div>
+        <div class="producto">Producto 3</div>
+    </section>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <p>
+        Aprende <span class="destacado">CSS</span> practicando.
+    </p>
+
+</body>
+</html>

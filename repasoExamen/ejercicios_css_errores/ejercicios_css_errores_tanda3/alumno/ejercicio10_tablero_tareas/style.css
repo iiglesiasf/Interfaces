@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef0f6;
+    color: #1d2240;
+}
+
+.topbar {
+    display: flex;
+    justify-content: /*space-betwen; 1*/space-between;
+    /*align-items: center; 2*/ align-content: center;
+    padding: 14px 30px;
+    background-color: #2b2f6b;
+    color: white;
+}
+
+.acciones {
+    display: flex;
+    flex-direction: row-reverse;/*3*/
+    align-items: center;
+    gap: 16px;
+}
+
+.acciones a {
+    color: white;
+    text-decoration: none;
+}
+
+.nuevo {
+    padding: 8px 14px;
+    border-radius: 6px;
+    background-color: #f2a33a;
+    /*color: #1d2240;4*/ color: white;
+}
+
+.tablero {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 30px;
+}
+
+.columna {
+    flex:/*: 5*/ 1;
+    display: flex;
+    flex-direction: /*columns 6*/ column;
+    gap: 12px;
+    height: 380px;
+    padding: 14px;
+    background-color: #dfe3f1;
+    border-radius: 8px;
+}
+
+.columna h2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contador {
+    display: block;/*7*/
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #2b2f6b;
+    color: white;
+}
+
+.tarea {
+    padding: 12px;
+    background-color: white;
+    border-radius: 6px;
+}
+
+.tarea h3 {
+    flex-grow: 1;/*8*/
+}
+
+.prio {
+    padding: 2px 8px;
+    border-radius: 10px;
+    background-color: #ffe3b0;
+}
+
+.tarea:last-child {
+    align-self: flex-end;
+}
+
+.equipo {
+    padding: 0 30px 24px;
+}
+
+.equipo h2 {
+    margin-bottom: 12px;
+}
+
+.avatares {
+    display: flex;
+    /*align-content: flex-start;9*/justify-content: flex-start;
+    /*flex-wrap: wrap;10*/
+    gap: 8px;
+    width: 260px;
+    height: 150px;
+    padding: 8px;
+    background-color: #dfe3f1;
+    border-radius: 8px;
+}
+
+.avatar {
+    flex: 0 0 40;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #2b2f6b;
+    color: white;
+    /*line-height: 40px;11 sobra*/
+    text-align: center;
+}
+
+.avatar.yo {
+    order: 1;
+    background-color: #f2a33a;
+    color: #1d2240;
+}
+
+.pie {
+    display: flex;
+    padding: 20px 30px;
+    background-color: #2b2f6b;
+    color: white;
+}
+
+.pie p:last-child {
+    /*margin: left auto; 12*/ justify-items: flex-end;
+}

@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff8ee;
+    color: #3b2a1a;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #7a4a21;
+    color: white;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.menu a:hover,
+.menu a.activo {
+    background-color: #a56a38;
+}
+
+.menu .reservar {
+    background-color: #f2a33a;
+    color: #3b2a1a;
+}
+
+.hero {
+    position: relative;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #d9a066;
+    color: white;
+}
+
+.hero .etiqueta {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background-color: #7a4a21;
+}
+
+.hero h2 {
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 520px;
+    margin-bottom: 20px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background-color: white;
+    color: #7a4a21;
+    text-decoration: none;
+}
+
+main {
+    padding: 40px 30px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tarjeta {
+    width: 22%;
+    margin: 10px;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #e3cdb0;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.18);
+}
+
+.tarjeta img {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.tarjeta h3::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    margin: 8px auto;
+    background-color: #f2a33a;
+}
+
+.pie {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px 30px;
+    background-color: #3b2a1a;
+    color: white;
+}
+
+.columna {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pie a {
+    color: #f0d9b5;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    .cabecera {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .tarjeta {
+        width: 100%;
+    }
+    .pie {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

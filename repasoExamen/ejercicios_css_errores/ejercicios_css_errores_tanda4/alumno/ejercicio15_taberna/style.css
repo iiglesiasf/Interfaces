@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fbf6ec;
+    color: #3a2a1c;
+}
+
+.cabecera {
+    display: flex;
+    /*flex-direction: column 1*/
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    background-color: #7b2d26;
+    color: white;
+}
+
+.cabecera h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    margin: 8px center 0;
+    background-color: #f2c14e;
+}
+
+.carta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);/*2*/
+
+    /*gap: 20xp; 3*/gap: 20px;
+    width: 92%;
+    max-width: 1000px;
+    margin: 24px auto;
+}
+
+.seccion {
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.seccion h2 {
+    margin-bottom: 10px;
+    /*border-botom: 4*/ border-bottom: 2px solid #7b2d26;
+}
+
+.platos {
+    list-style: none;
+}
+
+.plato {
+    display: flex;
+    /*flex-direction: column 5*/
+    align-items: baseline;
+    padding: 8px 6px;
+    border-bottom: 1px solid #ece4d6;
+}
+
+.plato:nth-child(even) {
+    background-color: #fbf6ec;
+}
+
+.plato:last-child { /*6*/
+    border-bottom: none;
+}
+
+.puntos {
+    margin: 0 8px;
+    border-bottom: 2px dotted #b9a98f;
+}
+
+.plato[data-vegano] .nombre::after {/*7*/
+    content: " (V)";
+    color: #3d7a3d;
+}
+
+.vinos {
+    grid-column: 1 / span 4;
+}
+
+.menu-dia {
+    width: 80%;
+    margin: 0 auto 30;
+    padding: 20px;
+    background-color: white;
+    border: 2px dotted #7b2d26;
+    border-radius: 10px;
+}
+
+.pasos {
+    display: flex;
+    align-content: space-between;
+    margin-top: 14px;
+}
+
+.paso {
+    /*display: flex; 9*/ display: block;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #f2c14e;
+}
+
+/*#reservas { 10*/#reservar {
+    display: block;
+    width: 200px;
+    margin: 0 auto 30px;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: #7b2d26;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+.pie {
+    padding: 20px;
+    background-color: #3a2a1c;
+    color: white;
+    text-align: center;
+}

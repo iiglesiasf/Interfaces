@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f1ea;
+    color: #222;
+}
+
+.top {
+    /*position: relative;*/position: sticky; top:0;
+    overflow: hidden;
+    padding: 50px 30px;
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+}
+
+.cinta {
+    position: absolute;
+    top: 34px;
+    right: -62px;
+    width: 230px;
+    padding: 6px 0;
+    background-color: #e07a1f;
+    text-align: center;
+    transform: rotate(45deg);
+}
+
+nav {
+    background-color: #14263f;
+}
+
+/*nav > li {*/ nav > ul {
+    display: flex;
+    justify-content: center;
+    /*list-style: none;*/ list-style-type: none;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    /*display: block;*/ display: inline-block;
+    padding: 14px 22px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #e07a1f;
+}
+
+nav li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 5;
+    min-width: 150px;
+    background-color: #14263f;
+    /*list-style: none;*/ list-style-type: none;
+}
+
+nav li:hover > ul {
+    display: block;
+}
+
+.contenedor {
+    display: flex;
+    align-item/*s*/: flex-start;
+    gap: 30px;
+    width: 90%;
+    margin: 30px auto /*0*/;
+}
+
+main {
+    flex: 3;
+}
+
+.contenedor aside {
+    flex: 1;
+}
+
+h2 {
+    margin-bottom: 14px;
+}
+
+.programa {
+    /*list-style: none;*/ list-style-type: none;
+    margin-bottom: 30px;
+}
+
+.programa li {
+    padding: 10px 14px;
+    border-bottom: 1px solid #d8d2c4;
+}
+
+/*.programa li:nth-child(impar) {*/.programa li:nth-child(odd){
+    background-color: #ebe6da;
+}
+
+.programa li:last-child {
+    border-bottom: none;
+}
+
+.hora {
+    display: inline-block;
+    width: 70px;
+}
+
+.estrella::after {
+    content: "★";
+    margin-left: 8px;
+}
+
+.entradas {
+    width: 100%;
+    border-collapse: /*collapsed*/ collapse;
+}
+
+.entradas th,
+.entradas td {
+    padding: 8px 12px;
+    border: 1px solid #bbb;
+    text-align: left;
+    /*margin-left: 5px;*/
+}
+
+.entradas td:last-child {
+    text-align: right;
+    /*margin-right: 5px;*/
+}
+
+.caja {
+    padding: 20px;
+    background-color: white;
+    border: 2px /*solid*/ #1d3557;
+    border-radius: 10px;
+}
+
+.caja label {
+    display: block;
+    margin-top: 12px;
+}
+
+.caja input {
+    width: 100%;
+    margin-top: 4px;
+    padding: 8px;
+}
+
+.caja input:focus {
+    outline: 3px solid #e07a1f;
+}
+
+.check {
+    display: flex;
+    /*align-items: center;*/justify-items: center;
+    gap: 8px;
+    /*margin-top: 12px;*/
+}
+
+.check label {
+    margin-top: 0;
+}
+
+.caja input[type="checkbox"]:checked + label {
+    border-bottom: 2px solid #e07a1f;
+}
+
+.caja button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px;
+    border: none;
+    background-color: #e07a1f;
+    color: white;
+}
+
+.pie {
+    padding: 20px;
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+}

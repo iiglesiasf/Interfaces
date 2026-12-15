@@ -1,0 +1,8 @@
+EJERCICIO REPASO 18: style.css    ENCUENTRA 12 ERRORES
+
+Tema: Position (fixed, absolute, relative), z-index, centrado con márgenes negativos, overflow y flex
+
+El archivo index.html está bien. Abre index.html en el navegador y compáralo con la imagen
+resultado_final.png. Localiza los 12 errores de style.css y corrígelos hasta que la página
+se vea igual que en la imagen. Anota en cada caso la línea, el error y la corrección.
+Algunos errores solo se aprecian al pasar el ratón por encima de un elemento o al hacer scroll.
