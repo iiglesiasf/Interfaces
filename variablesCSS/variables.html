@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables en CSS</title>
+    <style>
+        /*Crea las siguientes variables:
+            Colores: principal(títulos, subtítulos, color fondo botón) #3498db, secundario(hover botón, borde nota) #2ecc71, texto #333333, fondo body #f2f2f2
+            Fuentes: pricipal Arial, sans-serif, tamaño h1 32px, tamaño texto 17px
+            Altos/Anchos: ancho contenedor 800px
+            Bordes: border radio del contenedor, nota, botón 10px
+            Sombra: del contenedor y botón 0 4px 10px rgba(0, 0, 0, 0.2);
+            Espaciados: (contenedor, nota) 20px
+
+            (variables locales)
+            Para la propia nota crea un color de fondo #fff3cd y color de texto #856404;
+            Para botón crea un color de texto white y padding: 10px 20px;
+        */
+
+        /*VARIABLES GLOBALES*/
+        :root{
+            /*COLORES*/
+            --color-principal: #3498db;
+            --color-secundario: #2ecc71;
+            --color-texto: #333333;
+            --fondo-principal: #f2f2f2;
+
+            /*FUENTES Y TAMAÑOS*/
+            --fuente-principal: Arial, sans-serif;
+            --tamano-titulo: 32px;
+            --tamaño-texto: 17px;
+
+            /*ALTO y ANCHO*/
+            --ancho-contenedor: 800px;
+            
+            /*BORDES*/
+            --border-radio: 10px;
+
+            /*SOMBRA*/
+            --sombra: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+            /*ESPACIADO*/
+            --espaciado: 20px;
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: var(--fondo-principal);
+            font-family: var(--fuente-principal);
+            color: var(--color-texto);
+            font-size: var(--tamaño-texto);
+        }
+
+        h1{
+            color: var(--color-principal);
+            text-align: center;
+            font-size: var(--tamano-titulo);
+            margin-top: 20px;
+        }
+
+        .container{
+            max-width: var(--ancho-contenedor);
+            box-shadow: var(--sombra);
+            border-radius: var(--border-radio);
+            padding: var(--espaciado);
+            margin: 0 auto;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            margin-top: 20px;
+            gap: 20px;
+        }
+
+        .container h2{
+            color: var(--color-principal);
+
+        }
+
+        .container .note{
+            /*VARIABLES LOCALES: solo pueden usarse dentro de un selector*/
+            --fondo-nota: #fff3cd;
+            --texto-nota: #856404;
+
+            background-color: var(--fondo-nota);
+            color: var(--texto-nota);
+            padding: 15px;
+            border-radius: var(--border-radio);
+            box-shadow: var(--sombra);
+            border-left: 3px solid rgb(53, 255, 53);
+        }
+
+        button{
+            background-color: var(--color-principal);
+            color: white;
+            border-radius: var(--border-radio);
+            padding: 10px;
+            box-shadow: var(--sombra);
+            border: 1px solid var(--color-principal);
+            align-self: start;
+        }
+        
+    </style>
+</head>
+<body>
+    <!--
+        VARIABLES:
+        Son elementos que permiten guardar valores para reutilizarlos en diferentes partes de una hoja de estilos. (Ejem: utilizamos el 
+        mismo color azul en muchos elementos: títulos, botones, enlaces, bordes...)
+        
+        Ventajas: evitan repetir valores, facilitan el mantenimiento del código, permiten cambiar el diseño desde un único lugar, ayudan a mantener coherencia visual.
+        
+        Las variables pueden tener distinto alcance:
+            Global(usar estas) (declaradas en el selector :root (elemento raíz), pueden accederse a través de todo el documento)
+            Local (declaradas dentro del propio elemento (selector usado), solo pueden usarse dentro del selector donde se declara)
+
+        Sintaxis Creación: 
+            Variable global en el elemento raíz
+            :root {
+                --color-principal: #3498db; 
+                }
+
+            Variable local en el propio elemento
+            selector {
+                --nota-bg: yellow; 
+            }
+
+        
+        Para utilizar las variables: 
+        función var(): se utiliza para insertar el valor de una variable CSS declarada
+        Sintaxis:
+            propiedad: var(--nombre-variable);
+
+            background-color: var(--color-principal);
+
+            .nota {
+                --nota-bg: yellow;
+                background-color: var(--nota-bg); 
+            }
+
+
+        ¿QUÉ PODEMOS GUARDAR COMO VARIABLES?
+        
+        Colores
+            --color-principal: #252525;
+            --color-secundario: #3498db;
+            --color-texto: #333333;
+
+        Fuentes y tamaños de texto
+            --fuente-principal: Arial, sans-serif;
+            --tamano-texto: 16px;
+
+       Anchos o altos de contenedores:
+            --ancho-contenedor: 1200px;
+            --alto-cabecera: 80px;
+
+       Bordes, bordes redondeados:
+            --radio-borde: 10px;
+
+        Sombras de textos, contenedores:
+            --sombra: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+
+        MEDIA QUERIES:
+        Podemos modificar el valor dentro de una media query
+            @media (max-width: 480px) {
+                :root {
+                    --tamano-titulo: 24px;
+                }
+            }
+    -->
+    <h1>VARIABLES EN CSS</h1>
+    <div class="container">
+        <h2>Este es un contanedor que usa variables css</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam semper diam at erat pulvinar, at pulvinar felis blandit.</p>
+        <p class="note">Esta es una nota</p>
+        <button>Más información</button>
+    </div>
+</body>
+</html>
