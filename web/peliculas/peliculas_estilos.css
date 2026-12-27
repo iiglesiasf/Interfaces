@@ -1,0 +1,219 @@
+*{ /*Reset basico*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    padding: 64px;
+}
+
+/*Titulo de seccion*/
+h1{
+    font-family: Amaranth-Bold;
+    font-size: 64px;
+    margin-bottom: 5px;
+}
+
+p{
+    font-family: Shanti;
+    font-size: 24px;
+    color: #A39EAB;
+}
+
+
+.pag_peliculas{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 32px;
+}
+
+/* Sección de filtros*/
+
+.filtros{
+    background-color: #171916;
+    border-radius: 16px;
+    border: 2px solid rgb(42, 42, 42);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    
+}
+
+.filtros h3{
+    font-family: Amaranth-Bold;
+    font-size: 26px;
+}
+
+.filtros h4, .filtros p, .peliculas p:first-child{
+    color: #A39EAB;
+    font-size: 16px;
+    font-family: Shanti;
+}
+
+.filtros h4{
+    margin-bottom: 12px;
+}
+
+.filtros button, .pags button{
+    background-color: #171916;
+    border: 2px solid rgb(42, 42, 42);
+    color: white;
+    border-radius: 8px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.filtros .generos-botones, .plataforma-botones, .idioma-botones{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.filtros .activo, .contenidos .activo, .pags .activo{
+    background-color: #B27547;
+    border: 2px solid #B27547;
+}
+
+.filtros .activo:hover, button:hover, .peliculas .pags button:hover{
+    background-color: #E09359;
+    border: 2px solid #E09359;
+}
+
+.filtros .anho div, .filtros .duracion div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.filtros .anho p, .filtros .duracion p{
+    color: #D59667;
+}
+
+.filtros .estrellas .iconos-estrellas img{
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+
+.peliculas span{
+    color: white;
+}
+
+.peliculas p:first-child{
+    margin-bottom: 32px;
+}
+
+/*Botones inferiores*/
+
+.pags{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.pags button {
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+/*Sliders*/
+
+.filtros input[type="range"] {
+    width: 100%;
+    height: 5px;
+    appearance: none;
+    background-color: #B27547;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+
+/*Galería*/
+
+.peliculas{
+    height: 300px;
+    border-radius: 12px;
+}
+
+.contenidos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 150px);
+    gap: 140px;
+    margin-bottom: 45px;
+
+}
+
+
+/*Textos de los enlaces*/
+
+.contenido a{
+    width:198px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-decoration: none;
+    position: relative;
+}
+
+a p{
+    color: white;
+    font-family: Shanti;
+    font-size: 16px;
+}
+
+a p:nth-child(4){
+    opacity: 0.5;
+}
+
+/*Etiqueta de puntuacion*/
+.puntuacion{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;    
+
+    background-color:rgba(0, 0, 0, 0.737);
+    border-radius: 6px;
+
+    padding: 2px 8px;
+    top: 10px;
+    left: 10px;
+
+}
+
+.puntuacion p{
+    color: white;
+}
+
+
+/* Fonts */
+
+@font-face{
+    font-family: 'Amaranth';
+    src: url(../fonts/Amaranth-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Amaranth-Bold';
+    src: url(../fonts/Amaranth-Bold.ttf);
+}
+
+@font-face{
+    font-family: 'Shanti';
+    src: url(../fonts/Shanti-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Franklin';
+    src: url(../fonts/LibreFranklin-Black.ttf)
+}

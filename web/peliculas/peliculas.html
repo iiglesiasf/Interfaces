@@ -3,123 +3,267 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Películas</title>
+    <link rel="stylesheet" href="peliculas_estilos.css" type="text/css" media="screen">
 </head>
 <body>
     <div>
-        <div class="entrada">
-            <h2>Películas</h2>
-            <p>Explora nuestro catálogo completo de largometrajes y estrenos exclusivos.</p>
-        </div>
 
-        <div class="filtros">
+        <h1>Películas</h1>
+        <p>Explora nuestro catálogo completo de largometrajes y estrenos exclusivos.</p>
 
-            <h3>Filtrar por</h3>
-                <div class="generos">
-                    <p>Género</p>
+        <div class="pag_peliculas">
+            <div class="filtros">
 
-
-                </div>
-
-                <div class="anho">
-                    <p>Género</p>
-
-
-                </div>
-
-                <div class="plataforma">
-                    <p>Género</p>
-
-
-                </div>
-
-                <div class="puntuacion">
-                    <p>Género</p>
-
-
-                </div>
-
-                <div class="duracion">
-                    <p>Género</p>
-
-
-                </div>
-
-                <div class="idioma">
-                    <p>Género</p>
-
-
-                </div>
-         
-        </div>
-
-        <div class="peliculas">
-            <p>Mostrando 124 películas</p>
-            <div class="contenidos">
-                <div class="contenido">
-                        <a href="#">
-                            <div class="puntuacion">
-                                <img class="estrella" src="images/estrella.svg" alt="iconoEstrella">
-                                <p>8.4</p>
-                            </div>
-
-                            <img class="peliculas" src="images/coyote.png" alt="pelicula">
-                            <p> Coyote VS Acme </p>
-                            <p> 2024 </p>
-                        </a>
+                <h3>Filtrar por</h3>
+                    <div class="generos">
+                        <h4>GÉNERO</h4>
+                        <div class="generos-botones">
+                            <button class="activo">Acción</button>
+                            <button>Románticas</button>
+                            <button>Aventura</button>
+                            <button>Terror</button>
+                            <button>Comedia</button>
+                            <button>Drama</button>
+                            <button>Fantasía</button>
+                            <button>Misterio</button>
+                        </div>
                     </div>
 
+                    <div class="anho">
+                        <div>
+                            <h4>AÑO</h4>
+                            <p>2005-2025</p>
+                        </div>
+
+                        <input type="range" min="2005" max="2025" value="2005">
+
+                    </div>
+
+                    <div class="plataforma">
+                        <h4>PLATAFORMA</h4>
+
+                        <div class="plataforma-botones">
+                            <button>Netflix</button>
+                            <button class="activo">Amazon</button>
+                            <button>Disney+</button>
+                            <button>HBO Max</button>
+                        </div>
+                    </div>
+
+                    <div class="estrellas">
+                        <h4>PUNTUACIÓN</h4>
+
+                        <div class="iconos-estrellas">
+                            <img src="../icons/estrella.svg">
+                            <img src="../icons/estrella.svg">
+                            <img src="../icons/estrella.svg">
+                            <img src="../icons/estrella.svg">
+                            <img src="../icons/estrella.svg">
+                        </div>
+                    </div>
+
+                    <div class="duracion">
+                        <div>
+                            <h4>DURACIÓN</h4>
+                            <p>90 - 180 min</p>
+                        </div>
+                        <input type="range" min="90" max="180" value="90">
+
+                    </div>
+
+                    <div class="idioma">
+                        <h4>IDIOMA</h4>
+                                     
+                        <div class="idioma-botones">
+                            <button class="activo">Español</button>
+                            <button>English</button>
+                            <button>Français</button>
+                            <button>Deutsch</button>
+                        </div>
+                    </div>
+            
+            </div>
+
+            <div class="peliculas">
+                <p>Mostrando <span>124</span> películas</p>
+                <div class="contenidos">
                     <div class="contenido">
-                        <a href="#">
-                            <div class="puntuacion">
-                                <img class="estrella" src="images/estrella.svg" alt="iconoEstrella">
-                                <p>8.4</p>
-                            </div>
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
 
-                            <img class="peliculas" src="images/coyote.png" alt="pelicula">
-                            <p> Coyote VS Acme </p>
-                            <p> 2024 </p>
-                        </a>
-                    </div>  
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>
 
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                </div>
+
+                <div class="contenidos">
                     <div class="contenido">
-                        <a href="#">
-                            <div class="puntuacion">
-                                <img class="estrella" src="images/estrella.svg" alt="iconoEstrella">
-                                <p>8.4</p>
-                            </div>
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
 
-                            <img class="peliculas" src="images/coyote.png" alt="pelicula">
-                            <p> Coyote VS Acme </p>
-                            <p> 2024 </p>
-                        </a>
-                    </div>  
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>
 
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                </div>
+
+                <div class="contenidos">
                     <div class="contenido">
-                        <a href="#">
-                            <div class="puntuacion">
-                                <img class="estrella" src="images/estrella.svg" alt="iconoEstrella">
-                                <p>8.4</p>
-                            </div>
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
 
-                            <img class="peliculas" src="images/coyote.png" alt="pelicula">
-                            <p> Coyote VS Acme </p>
-                            <p> 2024 </p>
-                        </a>
-                    </div>  
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>
 
-                    <div class="contenido">
-                        <a href="#">
-                            <div class="puntuacion">
-                                <img class="estrella" src="images/estrella.svg" alt="iconoEstrella">
-                                <p>8.4</p>
-                            </div>
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
 
-                            <img class="peliculas" src="images/coyote.png" alt="pelicula">
-                            <p> Coyote VS Acme </p>
-                            <p> 2024 </p>
-                        </a>
-                    </div>  
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                        <div class="contenido">
+                            <a href="#">
+                                <div class="puntuacion">
+                                    <img class="estrella" src="../icons/estrella.svg" alt="iconoEstrella">
+                                    <p>8.4</p>
+                                </div>
+
+                                <img class="peliculas" src="../images/coyote.png" alt="pelicula">
+                                <p> Coyote VS Acme </p>
+                                <p> 2024 </p>
+                            </a>
+                        </div>  
+
+                </div>
+
+                <div class="pags">
+                    <button>Anterior</button>
+                    <button class="activo">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>...</button>
+                    <button>99</button>
+                    <button>Siguiente</button>
+                </div>
+
             </div>
         </div>
     </div>
