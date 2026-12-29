@@ -137,6 +137,8 @@ h3{
     background-color: #2F302E;
 }
 
+/*Sinopsis*/
+
 .sinopsis h2{
     color: white;
     font-size: 36px;
@@ -170,13 +172,23 @@ h3{
     display: flex;
     align-items: center;
     gap: 8px;
-    
 }
+
+.resena p{
+    font-size: 16px;
+}
+
 
 .resena_nombre > img{
     height: 32px;
     width: 32px;
     border-radius: 25px;
+}
+
+.estrellas{
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
 .resena_nombre .estrellas img{
@@ -203,6 +215,10 @@ h3{
     display: flex;
     align-items: center;
     gap: 4px;
+}
+
+.resena_pie .likes p{
+    color: white;
 }
 
 .resena_pie img{

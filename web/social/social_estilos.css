@@ -1,0 +1,318 @@
+*{ /*Reset basico*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    padding: 64px;
+}
+
+/*Titulo de seccion*/
+h1{
+    font-family: Amaranth-Bold;
+    font-size: 64px;
+    margin-bottom: 5px;
+}
+
+p{
+    font-family: Shanti;
+    font-size: 24px;
+    color: #A39EAB;
+}
+
+/*Título inicial*/
+
+.titulo h2, h2{
+    color: white;
+    font-size: 36px;
+    font-family: Amaranth-Bold;
+    
+}
+
+.entrada{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+/*Contenido general*/
+
+.contenido-social{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 110px;
+}
+
+/* BARRA BUSQUEDA*/
+#busqueda{
+    display: flex;
+    gap: 15px;
+}
+
+#busqueda form input{
+    border: 1.5px solid #CAFF7F;
+    border-radius: 20px;
+    background-color: #1D2320;
+    padding: 7px 15px;
+    font-family: Shanti, sans-serif;
+    width: 320px;
+    height: 42px;
+    color: white;
+    padding-left: 42px;
+
+}
+
+#iconoBarra{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    transform: translateY(11px) translateX(15px);
+
+}
+
+
+/*RESEÑAS*/
+
+.resena{
+    background-color: #171916;
+    border-radius: 16px;
+    border: 2px solid rgb(42, 42, 42);
+    padding: 24px;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: justify;
+}
+
+h3{
+    font-family: Amaranth-Bold;
+}
+
+.resena p:not(.resena_nombreContenido){
+    font-size: 16px;
+}
+
+.resena_nombre{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    
+}
+
+.resena_nombre > img{
+    height: 32px;
+    width: 32px;
+    border-radius: 25px;
+}
+
+.estrellas{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.resena_nombre .estrellas img{
+    width: 20px;
+    height: 20px;
+}
+
+.resena_nombreContenido{
+    color: #D59667;
+    background-color: #0B0D09;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 10px;
+    display: inline-block;
+    width: fit-content;
+}
+
+.resena_pie{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.resena_pie .likes{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.resena_pie .likes p{
+    color: white;
+}
+
+.resena_pie img{
+    width: 15px;
+    height: 15px;
+}
+
+.verMas{
+    color: #D59667;
+    font-family: Shanti;
+    text-decoration: none;
+    display: flex;
+    gap:5px;
+    
+}
+
+.verMas:hover{
+    color: #f1b17f;
+    
+}
+
+/*Usuarios*/
+
+.usuarios{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.seccion-usuarios h2{
+    margin-bottom: 20px;
+}
+
+.seccion-usuarios h3{
+    font-size: 16px;
+}
+
+.seccion-usuarios p{
+    font-size: 14px;
+}
+
+.datos{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nombre{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.usuario{
+    background-color: #171916;
+    border-radius: 16px;
+    border: 2px solid rgb(42, 42, 42);
+    padding: 16px 8px;
+    display: flex;
+    gap: 12px;
+}
+
+.usuario img{
+    height: 40px;
+    width: 40px;
+    border-radius: 25px;
+}
+
+.usuario button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    background-color: #B27547;
+    border: 1px solid #B27547;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    width: 63px;
+    height: 30px;
+}
+
+.usuario button a{
+    text-decoration: none;
+    color: white;
+    font-family: Shanti;
+    font-size: 16px;
+}
+
+.usuario button:hover{
+    background-color: #E09359;
+}
+
+.seccion-usuarios .verMas{
+    margin-top: 15px;
+}
+
+/*DEBATES*/
+
+.debates{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.debate{
+    background-color: #171916;
+    border-radius: 16px;
+    border: 2px solid rgb(42, 42, 42);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.seccion-debates > .verMas{
+    margin-top: 20px;
+}
+
+.seccion-debates h2{
+    margin-bottom: 20px;
+}
+
+.debate p{
+    font-size: 14px;
+    color: #D59667;
+}
+
+/*ACTIVIDADES*/
+
+.actividades{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.actividad p:first-child{
+    color: white;
+    font-size: 16px;
+}
+
+.actividad p:nth-child(2){
+    font-size: 14px;
+}
+
+/* Fonts */
+
+@font-face{
+    font-family: 'Amaranth';
+    src: url(../fonts/Amaranth-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Amaranth-Bold';
+    src: url(../fonts/Amaranth-Bold.ttf);
+}
+
+@font-face{
+    font-family: 'Shanti';
+    src: url(../fonts/Shanti-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Franklin';
+    src: url(../fonts/LibreFranklin-Black.ttf)
+}

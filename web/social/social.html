@@ -4,227 +4,251 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Social</title>
+    <link rel="stylesheet" href="social_estilos.css" type="text/css" media="screen">
 </head>
 <body>
 
     <div class="entrada">
-        <h1>Social</h1>
-        <p>Descubre las opiniones de miles de personas alrededor del mundo.</p>
+        <div class="entrada-texto">
+            <h1>Social</h1>
+            <p>Descubre las opiniones de miles de personas alrededor del mundo.</p>
+        </div>
         <div id="busqueda">
             <form> 
                 <img id="iconoBarra" src="../icons/searchIcon.svg" alt="Buscar"> 
-                <input type="search" name="buscar" placeholder="Buscar títulos, géneros...">
+                <input type="search" name="buscar" placeholder="Buscar usuarios...">
             </form>
         </div>
     </div>
 
+    <div class="contenido-social">
 
-    <div class="seccion-resenas">
-        <h2>Reseñas recientes</h2>
+        <div class="seccion-resenas">
+            <h2>Reseñas recientes</h2>
 
-        <div class="resena">
-            <div class="resena_nombre">
-                <img src="../images/fotoPerfil.png">
-                <h3>NombreUsuario</h3>
-                <div class="estrellas">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
+            <div class="resena">
+                <div class="resena_nombre">
+                    <img src="../images/fotoPerfil.png">
+                    <h3>NombreUsuario</h3>
+                    <div class="estrellas">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                    </div>
+                </div>
+
+                <p class="resena_nombreContenido">Gladiator II</p>
+
+                <p>Una secuela digna que mantiene viva la arena pero no llega a la grandeza emocional de la primera. Ridley Scott nos entrega batallas espectaculares y Paul Mescal cumple con creces.</p>
+
+                <div class="resena_pie">
+                    <p>Hace 3 días</p>
+                    <div class="likes">
+                        <img src="../icons/corazon.svg">
+                        <p>18 likes</p>
+                    </div>
                 </div>
             </div>
 
-            <p>Brillante a nivel visual y actoral. La actuación de Austin Butler es escalofriante y roba cada escena en la que aparece. Pierde algo de ritmo en el segundo acto, pero el clímax final es glorioso.</p>
+            <div class="resena">
+                <div class="resena_nombre">
+                    <img src="../images/fotoPerfil.png">
+                    <h3>NombreUsuario</h3>
+                    <div class="estrellas">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
+                        <img src="../icons/estrella.svg">
 
-            <div class="resena_pie">
-                <p>Hace 3 días</p>
-                <div class="likes">
-                    <img src="../icons/corazon.svg">
-                    <p>154 likes</p>
+                    </div>
+                </div>
+
+                <p class="resena_nombreContenido">Reino de Ceniza</p>
+
+                <p>El arranque de temporada es sensacional. La construcción del mundo fantástico tiene un cuidado meticuloso y la intriga palaciega te mantiene al borde del sillón. 
+                    ¡Recomendadísima!</p>
+
+                <div class="resena_pie">
+                    <p>Hace 1 semana</p>
+                    <div class="likes">
+                        <img src="../icons/corazon.svg">
+                        <p>84 likes</p>
+                    </div>
                 </div>
             </div>
+
+            <a class="verMas" href="#"> Ver más reseñas 
+                <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+            </a>
+
         </div>
 
-        <div class="resena">
-            <div class="resena_nombre">
-                <img src="../images/fotoPerfil.png">
-                <h3>NombreUsuario</h3>
-                <div class="estrellas">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
-                    <img src="../icons/estrella.svg">
+        <div class="seccion-usuarios">
+            <h2>Usuarios Populares</h2>
+            <div class="usuarios">
+                <div class="usuario">
+                    <a id="fotoPerfil" href="#">
+                        <img src="../images/fotoPerfil.png" alt="fotoPerfil">
+                    </a>
+                    <div class="datos">
+                        <div class="nombre">
+                            <h3>NombreUsuario</h3>
+                            <p>3.4k segs</p>
+                        </div>
+                        <button>Seguir</button>
+                    </div>
+                    
+                </div>
 
+                <div class="usuario">
+                    <a id="fotoPerfil" href="#">
+                        <img src="../images/fotoPerfil.png" alt="fotoPerfil">
+                    </a>
+                    <div class="datos">
+                        <div class="nombre">
+                            <h3>NombreUsuario</h3>
+                            <p>3.4k segs</p>
+                        </div>
+                        <button>Seguir</button>
+                    </div>
+                    
+                </div>
+
+                <div class="usuario">
+                    <a id="fotoPerfil" href="#">
+                        <img src="../images/fotoPerfil.png" alt="fotoPerfil">
+                    </a>
+                    <div class="datos">
+                        <div class="nombre">
+                            <h3>NombreUsuario</h3>
+                            <p>3.4k segs</p>
+                        </div>
+                        <button>Seguir</button>
+                    </div>
+                </div>
+
+                <div class="usuario">
+                    <a id="fotoPerfil" href="#">
+                        <img src="../images/fotoPerfil.png" alt="fotoPerfil">
+                    </a>
+                    <div class="datos">
+                        <div class="nombre">
+                            <h3>NombreUsuario</h3>
+                            <p>3.4k segs</p>
+                        </div>
+                        <button>Seguir</button>
+                    </div>
+                </div>
+
+                <div class="usuario">
+                    <a id="fotoPerfil" href="#">
+                        <img src="../images/fotoPerfil.png" alt="fotoPerfil">
+                    </a>
+                    <div class="datos">
+                        <div class="nombre">
+                            <h3>NombreUsuario</h3>
+                            <p>3.4k segs</p>
+                        </div>
+                        <button>Seguir</button>
+                    </div>
+                </div>
+            </div>
+            <a class="verMas" href="#"> Ver más usuarios 
+                <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+            </a>
+
+        </div>
+
+        <div class="seccion-debates">
+            <h2>Debates</h2>
+            <div class="debates">
+                <div class="debate">
+                    <h3>¿Cuál es el mejor final de una película?</h3>
+                    <p>56 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
+                </div>
+
+                <div class="debate">
+                    <h3>¿Qué serie veríais en invierno?</h3>
+                    <p>32 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
+                </div>
+
+                <div class="debate">
+                    <h3>¿Qué película esperas ansiosamente?</h3>
+                    <p>41 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
+                </div>
+
+                <div class="debate">
+                    <h3>¿Serie favorita?</h3>
+                    <p>126 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
+                </div>
+
+                <div class="debate">
+                    <h3>El peor final de la historia del cine...</h3>
+                    <p>3150 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
+                </div>
+
+                <div class="debate">
+                    <h3>¡Llega la nueva temporada!</h3>
+                    <p>11 comentarios</p>
+                    <a class="verMas" href="#"> Participa en el debate 
+                        <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+                    </a>
                 </div>
             </div>
 
-            <p>Dune parte 2 expande el universo de Herbert de forma visualmente apabullante. 
-                El diseño de sonido es estruendoso y majestuoso, aunque se echa en falta un poco más de desarrollo en los personajes secundarios.</p>
+            <a class="verMas" href="#"> Ver todos los debates (48)
+                <img class="flecha" src="../icons/flecha.svg" alt="flecha">
+            </a>
+        </div>
 
-            <div class="resena_pie">
-                <p>Hace 1 semana</p>
-                <div class="likes">
-                    <img src="../icons/corazon.svg">
-                    <p>84 likes</p>
+        <div class="seccion-actividad">
+            <h2>Actividad reciente</h2>
+            <div class="actividades">
+                <div class="actividad">
+                    <p>Alejandro_Cine ha añadido 'Eclipse lunar' a su lista de favoritos</p>
+                    <p>Hace 5 min</p>
+                </div>
+
+                <div class="actividad">
+                    <p>Beatriz_Critica ha seguido a 'Sofia_Director'</p>
+                    <p>Hace 12 min</p>
+                </div>
+
+                <div class="actividad">
+                    <p>CinefiloAnonimo valoró 'Dune: Parte Dos' con 5 estrellas</p>
+                    <p>Hace 30 min</p>
+                </div>
+
+                <div class="actividad">
+                    <p>Diana_Writers comentó en el debate sobre la dirección de Nolan</p>
+                    <p>Hace 1 hora</p>
+                </div>
+
+                <div class="actividad">
+                    <p>Paco_pelis comentó en el debate ¿Qué pelis veríais en invierno?</p>
+                    <p>Hace 1 hora</p>
                 </div>
             </div>
+
         </div>
-
-        <a class="verMas" href="#"> Ver más reseñas 
-            <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-        </a>
-
-    </div>
-
-    <div class="seccion-usuarios">
-        <h2>Usuarios Populares</h2>
-        <div class="usuario">
-            <a id="fotoPerfil" href="#">
-                <img src="../images/fotoPerfil.png" alt="fotoPerfil">
-            </a>
-            <div class="datos">
-                <h3>NombreUsuario</h3>
-                <p>3.4k segs</p>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <div class="usuario">
-            <a id="fotoPerfil" href="#">
-                <img src="../images/fotoPerfil.png" alt="fotoPerfil">
-            </a>
-            <div class="datos">
-                <h3>NombreUsuario</h3>
-                <p>3.4k segs</p>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <div class="usuario">
-            <a id="fotoPerfil" href="#">
-                <img src="../images/fotoPerfil.png" alt="fotoPerfil">
-            </a>
-            <div class="datos">
-                <h3>NombreUsuario</h3>
-                <p>3.4k segs</p>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <div class="usuario">
-            <a id="fotoPerfil" href="#">
-                <img src="../images/fotoPerfil.png" alt="fotoPerfil">
-            </a>
-            <div class="datos">
-                <h3>NombreUsuario</h3>
-                <p>3.4k segs</p>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <div class="usuario">
-            <a id="fotoPerfil" href="#">
-                <img src="../images/fotoPerfil.png" alt="fotoPerfil">
-            </a>
-            <div class="datos">
-                <h3>NombreUsuario</h3>
-                <p>3.4k segs</p>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <a class="verMas" href="#"> Ver más usuarios 
-            <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-        </a>
-
-    </div>
-
-    <div class="seccion-debates">
-        <h2>Debates</h2>
-        <div class="debates">
-            <div class="debate">
-                <h3>¿Cuál es el mejor final de una película?</h3>
-                <p>56 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-
-            <div class="debate">
-                <h3>¿Qué serie veríais en invierno?</h3>
-                <p>32 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-
-            <div class="debate">
-                <h3>¿Qué película esperas ansiosamente?</h3>
-                <p>41 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-
-            <div class="debate">
-                <h3>¿Serie favorita?</h3>
-                <p>126 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-
-            <div class="debate">
-                <h3>El peor final de la historia del cine...</h3>
-                <p>3150 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-
-            <div class="debate">
-                <h3>¡Llega la nueva temporada!</h3>
-                <p>11 comentarios</p>
-                <a class="verMas" href="#"> Participa en el debate 
-                    <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-                </a>
-            </div>
-        </div>
-
-        <a class="verMas" href="#"> Ver todos los debates (48)
-            <img class="flecha" src="../icons/flecha.svg" alt="flecha">
-        </a>
-    </div>
-
-    <div class="seccion-actividad">
-        <div class="actividad">
-            <p>Alejandro_Cine ha añadido 'Eclipse lunar' a su lista de favoritos</p>
-            <p>Hace 5 min</p>
-        </div>
-
-        <div class="actividad">
-            <p>Beatriz_Critica ha seguido a 'Sofia_Director'</p>
-            <p>Hace 12 min</p>
-        </div>
-
-        <div class="actividad">
-            <p>CinefiloAnonimo valoró 'Dune: Parte Dos' con 5 estrellas</p>
-            <p>Hace 30 min</p>
-        </div>
-
-        <div class="actividad">
-            <p>Diana_Writers comentó en el debate sobre la dirección de Nolan</p>
-            <p>Hace 1 hora</p>
-        </div>
-
-        <div class="actividad">
-            <p>Paco_pelis comentó en el debate ¿Qué pelis veríais en invierno?</p>
-            <p>Hace 1 hora</p>
-        </div>
-
-
     </div>
 
     
