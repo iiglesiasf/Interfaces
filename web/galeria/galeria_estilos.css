@@ -92,6 +92,11 @@ body{
 
 }
 
+.contenido img:hover{
+    outline:  2px solid #CAFF7F;
+    box-shadow: 0px 8px 15px rgba(255, 255, 255, 0.2);
+}
+
 /*Titulos de seccion*/
 .titulo{
     display:flex;

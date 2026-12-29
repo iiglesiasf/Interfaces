@@ -79,7 +79,11 @@ p{
     border: 2px solid #B27547;
 }
 
-.filtros .activo:hover, button:hover, .peliculas .pags button:hover{
+.filtros button:hover, .pags button:hover{
+    background-color: #2F302E;
+}
+
+.filtros .activo:hover, .pags .activo:hover{
     background-color: #E09359;
     border: 2px solid #E09359;
 }
