@@ -1,0 +1,24 @@
+*{ /*Reset basico*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    padding: 64px;
+}
+
+/*Titulo de seccion*/
+h1{
+    font-family: Amaranth-Bold;
+    font-size: 64px;
+    margin-bottom: 5px;
+}
+
+p{
+    font-family: Shanti;
+    font-size: 24px;
+    color: #A39EAB;
+}

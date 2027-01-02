@@ -1,0 +1,21 @@
+/* Fonts */
+
+@font-face{
+    font-family: 'Amaranth';
+    src: url(fonts/Amaranth-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Amaranth-Bold';
+    src: url(fonts/Amaranth-Bold.ttf);
+}
+
+@font-face{
+    font-family: 'Shanti';
+    src: url(fonts/Shanti-Regular.ttf);
+}
+
+@font-face{
+    font-family: 'Franklin';
+    src: url(fonts/LibreFranklin-Black.ttf)
+}

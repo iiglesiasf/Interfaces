@@ -15,7 +15,7 @@ body{
     width: 100%;
     position: relative;
     opacity: 0.5;
-    object-position: cover;
+    object-fit: cover;
 }
 
 .portadaElementos{
@@ -51,7 +51,6 @@ body{
 .portadaElementos a{
     text-decoration: none;
     color: white;
-    text-align:center;
 }
 
 .boton-play{
@@ -92,11 +91,6 @@ body{
 
 }
 
-.contenido img:hover{
-    outline:  2px solid #CAFF7F;
-    box-shadow: 0px 8px 15px rgba(255, 255, 255, 0.2);
-}
-
 /*Titulos de seccion*/
 .titulo{
     display:flex;
@@ -108,7 +102,6 @@ body{
 
 
 .titulo h2{
-    color: white;
     font-size: 36px;
     font-family: Amaranth-Bold;
     
@@ -129,7 +122,6 @@ body{
 .puntuacion{
     position: absolute;
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 6px;    
 
@@ -172,27 +164,4 @@ a p{
 
 a p:nth-child(4){
     opacity: 0.5;
-}
-
-
-/* FONTS */
-
-@font-face{
-    font-family: 'Amaranth';
-    src: url(../fonts/Amaranth-Regular.ttf);
-}
-
-@font-face{
-    font-family: 'Amaranth-Bold';
-    src: url(../fonts/Amaranth-Bold.ttf);
-}
-
-@font-face{
-    font-family: 'Shanti';
-    src: url(../fonts/Shanti-Regular.ttf);
-}
-
-@font-face{
-    font-family: 'Franklin';
-    src: url(../fonts/LibreFranklin-Black.ttf)
 }

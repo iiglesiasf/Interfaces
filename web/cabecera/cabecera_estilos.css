@@ -31,7 +31,6 @@ header{
 
 #logo > img{
     width: 35px;
-    height: auto;
 }
 
 #logo h1{
@@ -44,7 +43,6 @@ header{
 /* MENU DE NAVEGACION */
 #headerMap{
     display: flex;
-    flex-direction: row;
     gap: 32px;
 
 }
@@ -55,9 +53,7 @@ header{
     color: #A39EAB;
     font-family: Amaranth, sans-serif;
     font-size: 23px;
-    display: flex;
     transform: translateY(2px);
-
 }
 
 
@@ -83,12 +79,11 @@ header{
     border: 1.5px solid #CAFF7F;
     border-radius: 20px;
     background-color: #1D2320;
-    padding: 7px 15px;
+    padding: 7px 15px 7px 34px;
     font-family: Shanti, sans-serif;
     width: 220px;
     height: 32px;
     color: white;
-    padding-left: 34px;
 
 }
 
@@ -124,7 +119,6 @@ footer{
 
 footer img{
     width: 30px;
-    height: auto;
 }
 
 footer a{
@@ -151,27 +145,4 @@ footer a:visited{
     font-family: Shanti;
     font-size: 14px;
     color: #A39EAB;
-}
-
-
-/* FONTS */
-
-@font-face{
-    font-family: 'Amaranth';
-    src: url(../fonts/Amaranth-Regular.ttf);
-}
-
-@font-face{
-    font-family: 'Amaranth-Bold';
-    src: url(../fonts/Amaranth-Bold.ttf);
-}
-
-@font-face{
-    font-family: 'Shanti';
-    src: url(../fonts/Shanti-Regular.ttf);
-}
-
-@font-face{
-    font-family: 'Franklin';
-    src: url(../fonts/LibreFranklin-Black.ttf)
 }
